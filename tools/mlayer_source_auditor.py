@@ -284,8 +284,7 @@ class JsonSourceParser:
     """
     Parses JSON source collections from a directory.
 
-    Defaults expect files:
-        prefixes.json
+    Defaults expect files (see DEFAULT_COLLECTION_FILES):
         systems.json
         dimensions.json
         aspects.json
@@ -309,7 +308,6 @@ class JsonSourceParser:
     """
 
     DEFAULT_COLLECTION_FILES = {
-        "prefixes": "prefixes.json",
         "systems": "systems.json",
         "dimensions": "dimensions.json",
         "aspects": "aspects.json",
@@ -319,7 +317,10 @@ class JsonSourceParser:
         "conversions": "conversions.json",
         "casts": "casts.json",
         "references": "references.json",
-        "aspectscales": "aspectscales.json"
+        "aspectscales": "aspectscales.json",
+        "scaletypes": "scaletypes.json",  # JSON only (no SQL table)
+        "quantities": "quantities.json",
+        "aspectquantities": "aspectquantities.json",
     }
 
     def __init__(
@@ -383,27 +384,35 @@ class MlayerSourceAuditor:
     """
 
     SQL_TO_JSON_COUNT_MAP = {
-        "prefix": "prefixes",
         "system": "systems",
         "dimension": "dimensions",
         "aspect": "aspects",
         "unit": "units",
         "scale": "scales",
         "function": "functions",
+        "quantity": "quantities",
         "aspect_scale": "aspectscales",
+        "aspect_quantity": "aspectquantities",
         "conversion_cast": None,
         "reference": "references",
     }
 
     SQL_TO_JSON_ENTITY_KEY_MAP = {
-        "prefix": "prefixes",
         "system": "systems",
         "dimension": "dimensions",
         "aspect": "aspects",
+        "quantity": "quantities",
         "unit": "units",
         "scale": "scales",
         "function": "functions",
         "reference": "references"
+    }
+
+    # Association tables without an id: SQL table -> (JSON collection, natural key columns).
+    # Both sources use the same column names for the key.
+    SQL_TO_JSON_ASSOCIATION_KEY_MAP = {
+        "aspect_scale": ("aspectscales", ("aspect_id", "scale_id")),
+        "aspect_quantity": ("aspectquantities", ("aspect_id", "quantity_id")),
     }
 
     def __init__(
@@ -489,8 +498,8 @@ class MlayerSourceAuditor:
                     name_prefix="keys",
                 )
             )
-            report.key_comparisons.append(
-                self.compare_aspect_scale_keys_for_sources(
+            report.key_comparisons.extend(
+                self.compare_association_keys_for_sources(
                     sql_tables=self.sql_tables,
                     json_collections=self.json_collections,
                     name_prefix="keys",
@@ -519,8 +528,8 @@ class MlayerSourceAuditor:
                         name_prefix="filtered_keys",
                     )
                 )
-                report.filtered_key_comparisons.append(
-                    self.compare_aspect_scale_keys_for_sources(
+                report.filtered_key_comparisons.extend(
+                    self.compare_association_keys_for_sources(
                         sql_tables=self.filtered_sql_tables,
                         json_collections=self.json_collections,
                         name_prefix="filtered_keys",
@@ -937,26 +946,6 @@ class MlayerSourceAuditor:
             name_prefix="keys",
         )
 
-    def compare_conversion_cast_keys(self) -> KeyComparison:
-        sql_keys = {
-            self.sql_conversion_cast_key(row)
-            for row in self.sql_tables.get("conversion_cast", [])
-        }
-
-        json_keys = set()
-
-        for row in self.json_collections.get("conversions", []):
-            json_keys.add(self.json_conversion_key(row))
-
-        for row in self.json_collections.get("casts", []):
-            json_keys.add(self.json_cast_key(row))
-
-        return self.compare_key_sets(
-            name="keys:conversion_cast~conversions+casts",
-            sql_keys=sql_keys,
-            json_keys=json_keys,
-        )
-
     def compare_key_sets(
         self,
         *,
@@ -1029,40 +1018,39 @@ class MlayerSourceAuditor:
             row.get("function_id") or row.get("transform_id"),
             cls.normalise_parameters(row.get("parameters")),
         )
-    @classmethod
-    def aspect_scale_key(cls, row: dict[str, Any]) -> tuple[Any, ...]:
-        """
-        Composite semantic key for aspect_scale rows.
-        Both SQL (aspect_scale) and JSON (aspectscales) rows share
-        the same (aspect_id, scale_id) natural key.
-        """
-        return (
-            row.get("aspect_id"),
-            row.get("scale_id"),
-        )
-
-    def compare_aspect_scale_keys_for_sources(
+    def compare_association_keys_for_sources(
         self,
         *,
         sql_tables: dict[str, list[dict[str, Any]]],
         json_collections: dict[str, list[dict[str, Any]]],
         name_prefix: str = "keys",
-    ) -> KeyComparison:
-        sql_keys = {
-            self.aspect_scale_key(row)
-            for row in sql_tables.get("aspect_scale", [])
-        }
+    ) -> list[KeyComparison]:
+        """
+        Compare association tables (aspect_scale, aspect_quantity) by their
+        composite natural key, see SQL_TO_JSON_ASSOCIATION_KEY_MAP.
+        """
+        comparisons = []
 
-        json_keys = {
-            self.aspect_scale_key(row)
-            for row in json_collections.get("aspectscales", [])
-        }
+        for sql_table, (json_collection, columns) in (
+            self.SQL_TO_JSON_ASSOCIATION_KEY_MAP.items()
+        ):
+            sql_keys = {
+                tuple(row.get(column) for column in columns)
+                for row in sql_tables.get(sql_table, [])
+            }
+            json_keys = {
+                tuple(row.get(column) for column in columns)
+                for row in json_collections.get(json_collection, [])
+            }
+            comparisons.append(
+                self.compare_key_sets(
+                    name=f"{name_prefix}:{sql_table}~{json_collection}",
+                    sql_keys=sql_keys,
+                    json_keys=json_keys,
+                )
+            )
 
-        return self.compare_key_sets(
-            name=f"{name_prefix}:aspect_scale~aspectscales",
-            sql_keys=sql_keys,
-            json_keys=json_keys,
-        )
+        return comparisons
 
     @staticmethod
     def normalise_parameters(value: Any) -> str | None:

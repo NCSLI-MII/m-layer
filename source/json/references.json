@@ -3,9 +3,91 @@
     "id": "RF1",
     "name": "zero degrees Celsius",
     "sources": [
-      "https://www.bipm.org/en/si-brochure-9"
+      "https://www.bipm.org/en/si-brochure-9",
+      "The thermodynamic temperature $T$ such that $T/\\si{\\kelvin}=273.15$."
     ],
     "symbol": "(0_deg_C)"
+  },
+  {
+    "id": "RF10",
+    "name": "one-microwatt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\micro\\watt}/p_x)$, where $p_x > 0$ is a common arbitrary reference power."
+    ],
+    "symbol": "log_ratio_(1_μW)_to_px"
+  },
+  {
+    "id": "RF11",
+    "name": "one-microvolt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\micro\\volt}/u_x)$, where $u_x > 0$ is a common arbitrary reference voltage."
+    ],
+    "symbol": "log_ratio_(1_μV)_to_ux"
+  },
+  {
+    "id": "RF12",
+    "name": "one-millivolt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\milli\\volt}/u_x)$, where $u_x > 0$ is a common arbitrary reference voltage."
+    ],
+    "symbol": "log_ratio_(1_mV)_to_ux"
+  },
+  {
+    "id": "RF13",
+    "name": "one-volt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\volt}/u_x)$, where $u_x > 0$ is a common arbitrary reference voltage."
+    ],
+    "symbol": "log_ratio_(1_V)_to_ux"
+  },
+  {
+    "id": "RF14",
+    "name": "isotropic-radiator logarithmic reference",
+    "sources": [
+      "$\\log(G_{\\mathrm{i}}/g_x)$, where $G_{\\mathrm{i}}$ is the gain of an ideal isotropic radiator and $g_x > 0$ is a common arbitrary reference antenna gain.",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/0/699A6B0B120FA463C1258A60003E40A9"
+    ],
+    "symbol": "log_ratio_Gi_to_gx"
+  },
+  {
+    "id": "RF15",
+    "name": "half-wave-dipole logarithmic reference",
+    "sources": [
+      "$\\log(G_{\\mathrm{d}}/g_x)$, where $G_{\\mathrm{d}}$ is the gain of an ideal lossless half-wave dipole and $g_x > 0$ is a common arbitrary reference antenna gain."
+    ],
+    "symbol": "log_ratio_Gd_to_gx"
+  },
+  {
+    "id": "RF16",
+    "name": "one-milliwatt-per-hertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\milli\\watt\\per\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_mW.Hz-1)_to_sP_x"
+  },
+  {
+    "id": "RF17",
+    "name": "one-watt-per-hertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\watt\\per\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_W.Hz-1)_to_sP_x"
+  },
+  {
+    "id": "RF18",
+    "name": "one-microwatt-per-hertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\micro\\watt\\per\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_μW.Hz-1)_to_sP_x"
+  },
+  {
+    "id": "RF19",
+    "name": "one-milliwatt-per-kilohertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\milli\\watt\\per\\kilo\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_mW.kHz-1)_to_sP_x"
   },
   {
     "id": "RF2",
@@ -14,10 +96,106 @@
     "symbol": "(1_turn)"
   },
   {
+    "id": "RF20",
+    "name": "one-watt-per-kilohertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\watt\\per\\kilo\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_W.kHz-1)_to_sP_x"
+  },
+  {
+    "id": "RF21",
+    "name": "one-microwatt-per-kilohertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\micro\\watt\\per\\kilo\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_μW.kHz-1)_to_sP_x"
+  },
+  {
+    "id": "RF22",
+    "name": "one-milliwatt-per-megahertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\milli\\watt\\per\\mega\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_mW.MHz-1)_to_sP_x"
+  },
+  {
+    "id": "RF23",
+    "name": "one-watt-per-megahertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\watt\\per\\mega\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_W.MHz-1)_to_sP_x"
+  },
+  {
+    "id": "RF24",
+    "name": "one-microwatt-per-megahertz logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\micro\\watt\\per\\mega\\hertz})/s_{P,x})$, where $s_{P,x} > 0$ is a common arbitrary reference power distribution by frequency."
+    ],
+    "symbol": "log_ratio_(1_μW.MHz-1)_to_sP_x"
+  },
+  {
+    "id": "RF25",
+    "name": "one-picowatt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\pico\\watt}/p_x)$, where $p_x > 0$ is a common arbitrary reference power."
+    ],
+    "symbol": "log_ratio_(1_pW)_to_px"
+  },
+  {
+    "id": "RF26",
+    "name": "one-microvolt-per-metre logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\micro\\volt\\per\\metre})/E_x)$, where $E_x > 0$ is a common arbitrary reference electric field strength."
+    ],
+    "symbol": "log_ratio_(1_μV.m-1)_to_Ex"
+  },
+  {
+    "id": "RF27",
+    "name": "one-millivolt-per-metre logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\milli\\volt\\per\\metre})/E_x)$, where $E_x > 0$ is a common arbitrary reference electric field strength."
+    ],
+    "symbol": "log_ratio_(1_mV.m-1)_to_Ex"
+  },
+  {
+    "id": "RF28",
+    "name": "one-volt-per-metre logarithmic reference",
+    "sources": [
+      "$\\log((\\SI{1}{\\volt\\per\\metre})/E_x)$, where $E_x > 0$ is a common arbitrary reference electric field strength."
+    ],
+    "symbol": "log_ratio_(1_V.m-1)_to_Ex"
+  },
+  {
+    "id": "RF29",
+    "name": "one-per-hertz logarithmic reference for carrier-relative phase-noise density",
+    "sources": [
+      "$\\log((\\SI{1}{\\per\\hertz})/s_{c,x})$, where $s_{c,x} > 0$ is a common arbitrary reference density of the carrier-relative phase-noise power ratio by frequency."
+    ],
+    "symbol": "log_ratio_(1_Hz-1)_to_sC_x"
+  },
+  {
     "id": "RF3",
     "name": "positive half turn",
     "sources": [],
     "symbol": "(1/2_turn)"
+  },
+  {
+    "id": "RF30",
+    "name": "one-per-kilohertz logarithmic reference for carrier-relative phase-noise density",
+    "sources": [
+      "$\\log((\\SI{1}{\\per\\kilohertz})/s_{c,x})$, where $s_{c,x} > 0$ is a common arbitrary reference density of the carrier-relative phase-noise power ratio by frequency."
+    ],
+    "symbol": "log_ratio_(1_kHz-1)_to_sC_x"
+  },
+  {
+    "id": "RF31",
+    "name": "one-per-megahertz logarithmic reference for carrier-relative phase-noise density",
+    "sources": [
+      "$\\log((\\SI{1}{\\per\\megahertz})/s_{c,x})$, where $s_{c,x} > 0$ is a common arbitrary reference density of the carrier-relative phase-noise power ratio by frequency."
+    ],
+    "symbol": "log_ratio_(1_MHz-1)_to_sC_x"
   },
   {
     "id": "RF4",
@@ -33,28 +211,35 @@
   },
   {
     "id": "RF6",
-    "name": "zero degress Fahrenheit",
-    "sources": [],
+    "name": "zero degrees Fahrenheit",
+    "sources": [
+      "The thermodynamic temperature $T$ such that $T/\\si{\\kelvin}=459.67/1.8$."
+    ],
     "symbol": "(0_deg_F)"
   },
   {
     "id": "RF7",
-    "name": "zero decibel-milliwatt",
-    "sources": [],
-    "symbol": "(0_dBm)"
+    "name": "one-milliwatt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\milli\\watt}/p_x)$, where $p_x > 0$ is a common arbitrary reference power."
+    ],
+    "symbol": "log_ratio_(1_mW)_to_px"
   },
   {
     "id": "RF8",
-    "name": "zero pH",
+    "name": "logarithm of unit thermodynamic activity of $\\mathrm{H^+(aq)}$",
     "sources": [
-      "https://goldbook.iupac.org/terms/view/P04524"
+      "https://goldbook.iupac.org/terms/view/P04524",
+      "$\\log a_{\\mathrm{H^+(aq)}}$, where $a_{\\mathrm{H^+(aq)}}=1$"
     ],
-    "symbol": "(0_pH)"
+    "symbol": "log_activity_1_{H+_aq}"
   },
   {
     "id": "RF9",
-    "name": "zero decibel-watt",
-    "sources": [],
-    "symbol": "(0_dBW)"
+    "name": "one-watt logarithmic reference",
+    "sources": [
+      "$\\log(\\SI{1}{\\watt}/p_x)$, where $p_x > 0$ is a common arbitrary reference power."
+    ],
+    "symbol": "log_ratio_(1_W)_to_px"
   }
 ]

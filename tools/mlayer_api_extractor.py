@@ -70,6 +70,9 @@ from urllib3.util.retry import Retry
 
 LOG = logging.getLogger("mlayer_api_extractor")
 
+# 1.2: quantities and aspect-quantity associations added, prefixes removed (M-Layer v5.114).
+EXTRACTOR_VERSION = "1.2.0"
+
 
 # =============================================================================
 # Data structures
@@ -182,22 +185,25 @@ class MLayerApiExtractConfig:
     skip_unchanged: bool = True
     sort_rows: bool = True
 
-    user_agent: str = "mlayer-api-extractor/1.1"
+    user_agent: str = f"mlayer-api-extractor/{EXTRACTOR_VERSION}"
 
     collection_configs: list[CollectionConfig] = field(
         default_factory=lambda: [
             CollectionConfig("systems", "/systems", "systems.json"),
-            #CollectionConfig("prefixes", "/prefixes", "prefixes.json"),
             CollectionConfig("dimensions", "/dimensions", "dimensions.json"),
             CollectionConfig("functions", "/functions", "functions.json"),
             CollectionConfig("aspects", "/aspects", "aspects.json"),
+            CollectionConfig("quantities", "/quantities", "quantities.json"),
+            CollectionConfig(
+                "aspectquantities", "/aspectquantities", "aspectquantities.json"
+            ),
             CollectionConfig("units", "/units", "units.json"),
             CollectionConfig("scales", "/scales", "scales.json"),
             CollectionConfig("scaletypes", "/scaletypes", "scaletypes.json"),
             CollectionConfig("conversions", "/conversions", "conversions.json"),
             CollectionConfig("casts", "/casts", "casts.json"),
             CollectionConfig("references", "/references", "references.json"),
-            CollectionConfig("aspectscales","//aspectscales","aspectscales.json")
+            CollectionConfig("aspectscales", "/aspectscales", "aspectscales.json"),
         ]
     )
 
@@ -219,7 +225,7 @@ class MLayerApiClient:
         token: str | None = None,
         timeout_seconds: int = 30,
         retries: int = 3,
-        user_agent: str = "mlayer-api-extractor/1.1",
+        user_agent: str = f"mlayer-api-extractor/{EXTRACTOR_VERSION}",
         logger: logging.Logger | None = None,
     ) -> None:
         self.base_url = base_url.rstrip("/")
@@ -614,6 +620,11 @@ class MLayerApiExtractor:
                 str(row.get("name", "") or ""),
                 str(row.get("symbol", "") or ""),
             )
+        if collection_name == "aspectquantities":
+            return (
+                str(row.get("aspect_id", "")),
+                str(row.get("quantity_id", "")),
+            )
         return (
             str(row.get("id", "")),
             str(row.get("ml_name", "")),
@@ -655,7 +666,7 @@ class MLayerApiExtractor:
             },
             "tool": {
                 "name": "mlayer-api-extractor",
-                "version": "1.0.0",
+                "version": EXTRACTOR_VERSION,
             },
             "collections": collections,
             "summary": {

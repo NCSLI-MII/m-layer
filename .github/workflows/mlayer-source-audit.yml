@@ -5,22 +5,26 @@ on:
     paths:
       - "source/**"
       - "tools/**"
+      - "*.py"
+      - "pyproject.toml"
+      - "uv.lock"
       - ".github/workflows/mlayer-source-audit.yml"
   push:
     branches:
       - main
-    tags:
-      - "v*"
     paths:
       - "source/**"
       - "tools/**"
+      - "*.py"
+      - "pyproject.toml"
+      - "uv.lock"
       - ".github/workflows/mlayer-source-audit.yml"
   workflow_dispatch:
     inputs:
       sql_dump_path:
         description: "Path to PostgreSQL plain-text dump"
         required: false
-        default: "source/sqldata/m_layer_current.dmp"
+        default: "source/sqldump/m_layer.dmp"
       json_dir:
         description: "Path to JSON source directory"
         required: false
@@ -52,10 +56,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Install dependencies
+        run: uv sync --frozen
 
       - name: Resolve audit inputs
         id: inputs
@@ -97,7 +102,7 @@ jobs:
 
           if [ ! -f "$SQL_DUMP_PATH" ]; then
             echo "::error::SQL dump file not found: $SQL_DUMP_PATH"
-            echo "Expected a PostgreSQL plain-text pg_dump file under source/sqldata."
+            echo "Expected a PostgreSQL plain-text pg_dump file under source/sqldump."
             exit 1
           fi
 
@@ -115,8 +120,7 @@ jobs:
         shell: bash
         continue-on-error: true
         run: |
-          set -o pipefail
-
+          # The auditor exits 1 on expected differences; record the code instead of failing (steps run with bash -e).
           mkdir -p "$REPORT_DIR"
 
           SQL_DUMP_PATH="${{ steps.inputs.outputs.sql_dump_path }}"
@@ -138,12 +142,12 @@ jobs:
           fi
 
           echo "Running auditor..."
-          echo "python tools/summarize_mlayer_sources.py ${AUDIT_ARGS[*]}"
+          echo "uv run python summarize_mlayer_sources.py ${AUDIT_ARGS[*]}"
 
-          python summarize_mlayer_sources.py "${AUDIT_ARGS[@]}" \
-            2>&1 | tee "$TEXT_REPORT_PATH"
-
-          AUDIT_EXIT_CODE="${PIPESTATUS[0]}"
+          uv run python summarize_mlayer_sources.py "${AUDIT_ARGS[@]}" \
+            > "$TEXT_REPORT_PATH" 2>&1 || AUDIT_EXIT_CODE=$?
+          AUDIT_EXIT_CODE="${AUDIT_EXIT_CODE:-0}"
+          cat "$TEXT_REPORT_PATH"
 
           echo "exit_code=$AUDIT_EXIT_CODE" >> "$GITHUB_OUTPUT"
 

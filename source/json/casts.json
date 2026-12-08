@@ -17,51 +17,11 @@
   },
   {
     "dst_aspect_id": "AS101",
-    "dst_scale_id": "SC5",
-    "function_id": "FN5",
-    "parameters": "{}",
-    "src_aspect_id": "AS104",
-    "src_scale_id": "SC5"
-  },
-  {
-    "dst_aspect_id": "AS102",
-    "dst_scale_id": "SC5",
-    "function_id": "FN7",
-    "parameters": "{}",
-    "src_aspect_id": "AS105",
-    "src_scale_id": "SC5"
-  },
-  {
-    "dst_aspect_id": "AS101",
     "dst_scale_id": "SC69",
     "function_id": "FN3",
     "parameters": "{'a':'1', 'b': '-273.15'}",
     "src_aspect_id": "AS101",
     "src_scale_id": "SC5"
-  },
-  {
-    "dst_aspect_id": "AS104",
-    "dst_scale_id": "SC69",
-    "function_id": "FN3",
-    "parameters": "{'a':'1', 'b': '-273.15'}",
-    "src_aspect_id": "AS104",
-    "src_scale_id": "SC5"
-  },
-  {
-    "dst_aspect_id": "AS101",
-    "dst_scale_id": "SC69",
-    "function_id": "FN6",
-    "parameters": "{}",
-    "src_aspect_id": "AS104",
-    "src_scale_id": "SC69"
-  },
-  {
-    "dst_aspect_id": "AS102",
-    "dst_scale_id": "SC69",
-    "function_id": "FN8",
-    "parameters": "{}",
-    "src_aspect_id": "AS105",
-    "src_scale_id": "SC69"
   },
   {
     "dst_aspect_id": "AS10",

@@ -1,0 +1,35 @@
+{
+  "dataset_name": "mlayer",
+  "generated_at_utc": "2026-12-08T17:12:48+00:00",
+  "source": {
+    "type": "sqldump",
+    "upstream_version": "5.114",
+    "source_filename": "m_layer_v5.114.dmp",
+    "dumped_from_database_version": "17.4",
+    "pg_dump_version": "17.4"
+  },
+  "tool": {
+    "name": "mlayer-sqldump-manifest",
+    "version": "1.0.0"
+  },
+  "collections": {
+    "m_layer": {
+      "file": "m_layer.dmp",
+      "sha256": "01438e7d6603e6197cc55445364e8d05374f244ab4729f0f22292b71f2fe2529",
+      "row_count": 13475,
+      "tables": {
+        "aspect": 198,
+        "aspect_quantity": 254,
+        "aspect_scale": 1873,
+        "conversion_cast": 7154,
+        "dimension": 162,
+        "function": 8,
+        "quantity": 251,
+        "reference": 31,
+        "scale": 1825,
+        "system": 7,
+        "unit": 1712
+      }
+    }
+  }
+}

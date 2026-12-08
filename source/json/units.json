@@ -419,7 +419,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#D"
     ],
-    "symbol": "denier"
+    "symbol": "den"
   },
   {
     "id": "UN1046",
@@ -447,7 +447,7 @@
   },
   {
     "id": "UN1049",
-    "name": "",
+    "name": "null",
     "sources": [],
     "symbol": null
   },
@@ -525,7 +525,7 @@
   },
   {
     "id": "UN1058",
-    "name": "franklin (alternative name for ESU unit of charge) ",
+    "name": "franklin (alternative name for ESU unit of charge)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#F"
     ],
@@ -1241,7 +1241,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#D"
     ],
-    "symbol": "pt"
+    "symbol": "pt_{US_dry}"
   },
   {
     "id": "UN1139",
@@ -1389,7 +1389,7 @@
   },
   {
     "id": "UN1155",
-    "name": "pound per foot hour",
+    "name": "pound (avoirdupois) per foot hour",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#P"
     ],
@@ -1485,7 +1485,7 @@
   },
   {
     "id": "UN1166",
-    "name": "quad (1015 Btu_{IT})",
+    "name": "quad (1E15 Btu_{IT})",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#Q"
     ],
@@ -1497,13 +1497,14 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#D"
     ],
-    "symbol": "dry_qt"
+    "symbol": "qt_{US_dry}"
   },
   {
     "id": "UN1168",
     "name": "revolution",
     "sources": [
-      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#R"
+      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#R",
+      "ISO 80000-3:2006 3-14"
     ],
     "symbol": "r"
   },
@@ -1525,7 +1526,7 @@
   },
   {
     "id": "UN1170",
-    "name": "rhe (CGS unit of dynamic viscosity)",
+    "name": "rhe (CGS unit of fluidity)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#R"
     ],
@@ -1553,7 +1554,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#S"
     ],
-    "symbol": "sidereal_s"
+    "symbol": "s_{sidereal}"
   },
   {
     "id": "UN1174",
@@ -1629,7 +1630,7 @@
   },
   {
     "id": "UN1182",
-    "name": "",
+    "name": "mole per second per metre cubed",
     "sources": [
       "https://si-digital-framework.org/SI/units/metre-3.second-1.mole"
     ],
@@ -1695,7 +1696,7 @@
   },
   {
     "id": "UN1190",
-    "name": "tablespoon",
+    "name": "tablespoon (US)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
@@ -1723,7 +1724,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
-    "symbol": "therm_{EC}"
+    "symbol": "thm_{EC}"
   },
   {
     "id": "UN1194",
@@ -1735,15 +1736,7 @@
   },
   {
     "id": "UN1195",
-    "name": "ton-force (2000 lbf)",
-    "sources": [
-      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
-    ],
-    "symbol": "tonf"
-  },
-  {
-    "id": "UN1196",
-    "name": "ton, long (2240 lb)",
+    "name": "ton-force (US short ton)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
@@ -1751,7 +1744,7 @@
   },
   {
     "id": "UN1197",
-    "name": "ton, long, per cubic yard",
+    "name": "ton (UK long) per cubic yard",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
@@ -1791,7 +1784,7 @@
   },
   {
     "id": "UN1200",
-    "name": "ton, short, per hour",
+    "name": "ton (US short) per hour",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
@@ -1843,7 +1836,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#Y"
     ],
-    "symbol": "year"
+    "symbol": "y"
   },
   {
     "id": "UN1207",
@@ -1851,7 +1844,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#Y"
     ],
-    "symbol": "sidereal_year"
+    "symbol": "y_{sidereal}"
   },
   {
     "id": "UN1208",
@@ -1859,7 +1852,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#Y"
     ],
-    "symbol": "tropical_year"
+    "symbol": "y_{tropical}"
   },
   {
     "id": "UN1209",
@@ -2229,8 +2222,11 @@
   },
   {
     "id": "UN1250",
-    "name": "debye (CGS-EMU unit of electric dipole moment)",
-    "sources": [],
+    "name": "debye (CGS-ESU unit of electric dipole moment)",
+    "sources": [
+      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#D",
+      "https://goldbook.iupac.org/terms/view/D01533"
+    ],
     "symbol": "D"
   },
   {
@@ -2387,61 +2383,61 @@
   },
   {
     "id": "UN1271",
-    "name": null,
+    "name": "gram metre per second squared",
     "sources": [],
     "symbol": "g.m.s-2"
   },
   {
     "id": "UN1272",
-    "name": null,
+    "name": "gram per metre per second squared",
     "sources": [],
     "symbol": "g.m-1.s-2"
   },
   {
     "id": "UN1273",
-    "name": null,
+    "name": "gram metre squared per second squared",
     "sources": [],
     "symbol": "g.m2.s-2"
   },
   {
     "id": "UN1274",
-    "name": null,
+    "name": "gram metre squared per second cubed",
     "sources": [],
     "symbol": "g.m2.s-3"
   },
   {
     "id": "UN1275",
-    "name": null,
+    "name": "second to the fourth ampere squared per gram per metre squared",
     "sources": [],
     "symbol": "g-1.m-2.s4.A2"
   },
   {
     "id": "UN1276",
-    "name": null,
+    "name": "gram metre squared per second cubed per ampere squared",
     "sources": [],
     "symbol": "g.m2.s-3.A-2"
   },
   {
     "id": "UN1277",
-    "name": null,
+    "name": "second cubed ampere squared per gram per metre squared",
     "sources": [],
     "symbol": "g-1.m-2.s3.A2"
   },
   {
     "id": "UN1278",
-    "name": null,
+    "name": "gram metre squared per second squared per ampere",
     "sources": [],
     "symbol": "g.m2.s-2.A-1"
   },
   {
     "id": "UN1279",
-    "name": null,
+    "name": "gram per second squared per ampere",
     "sources": [],
     "symbol": "g.s-2.A-1"
   },
   {
     "id": "UN128",
-    "name": "fathom (U.S. survey foot)",
+    "name": "fathom (U.S. survey)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#F"
     ],
@@ -2449,61 +2445,61 @@
   },
   {
     "id": "UN1280",
-    "name": null,
+    "name": "gram metre squared per second squared per ampere squared",
     "sources": [],
     "symbol": "g.m2.s-2.A-2"
   },
   {
     "id": "UN1281",
-    "name": null,
+    "name": "gram metre",
     "sources": [],
     "symbol": "g.m"
   },
   {
     "id": "UN1282",
-    "name": null,
+    "name": "gram per metre cubed",
     "sources": [],
     "symbol": "g.m-3"
   },
   {
     "id": "UN1283",
-    "name": null,
+    "name": "gram metre per second",
     "sources": [],
     "symbol": "g.m.s-1"
   },
   {
     "id": "UN1284",
-    "name": null,
+    "name": "gram metre squared",
     "sources": [],
     "symbol": "g.m2"
   },
   {
     "id": "UN1285",
-    "name": null,
+    "name": "gram per metre per second",
     "sources": [],
     "symbol": "g.m-1.s-1"
   },
   {
     "id": "UN1286",
-    "name": null,
+    "name": "gram metre per second cubed per kelvin",
     "sources": [],
     "symbol": "g.m.s-3.K-1"
   },
   {
     "id": "UN1287",
-    "name": null,
+    "name": "gram per second cubed per kelvin",
     "sources": [],
     "symbol": "g.s-3.K-1"
   },
   {
     "id": "UN1288",
-    "name": null,
+    "name": "gram metre squared per second squared per kelvin",
     "sources": [],
     "symbol": "g.m2.s-2.K-1"
   },
   {
     "id": "UN1289",
-    "name": null,
+    "name": "second cubed ampere squared per gram per metre cubed",
     "sources": [],
     "symbol": "g-1.m-3.s3.A2"
   },
@@ -2517,61 +2513,61 @@
   },
   {
     "id": "UN1290",
-    "name": null,
+    "name": "joule per gram",
     "sources": [],
     "symbol": "J.g-1"
   },
   {
     "id": "UN1291",
-    "name": null,
+    "name": "joule per gram per kelvin",
     "sources": [],
     "symbol": "J.g-1.K-1"
   },
   {
     "id": "UN1292",
-    "name": null,
+    "name": "second ampere per gram",
     "sources": [],
     "symbol": "g-1.s.A"
   },
   {
     "id": "UN1293",
-    "name": null,
+    "name": "gram per second squared",
     "sources": [],
     "symbol": "g.s-2"
   },
   {
     "id": "UN1294",
-    "name": null,
+    "name": "second cubed kelvin per gram",
     "sources": [],
     "symbol": "g-1.s3.K"
   },
   {
     "id": "UN1295",
-    "name": null,
+    "name": "second cubed kelvin per gram per metre squared",
     "sources": [],
     "symbol": "g-1.m-2.s3.K"
   },
   {
     "id": "UN1296",
-    "name": null,
+    "name": "metre second squared per gram",
     "sources": [],
     "symbol": "g-1.m.s2"
   },
   {
     "id": "UN1297",
-    "name": null,
+    "name": "ohm metre squared per metre",
     "sources": [],
-    "symbol": "ohm.m2.m-1"
+    "symbol": "Ω.m2.m-1"
   },
   {
     "id": "UN1298",
-    "name": null,
+    "name": "newton per gram",
     "sources": [],
     "symbol": "N.g-1"
   },
   {
     "id": "UN1299",
-    "name": null,
+    "name": "gram per second",
     "sources": [],
     "symbol": "g.s-1"
   },
@@ -2593,13 +2589,13 @@
   },
   {
     "id": "UN1300",
-    "name": null,
+    "name": "metre second per gram",
     "sources": [],
     "symbol": "g-1.m.s"
   },
   {
     "id": "UN1301",
-    "name": null,
+    "name": "gram metre per second cubed per ampere",
     "sources": [],
     "symbol": "g.m.s-3.A-1"
   },
@@ -2611,43 +2607,43 @@
   },
   {
     "id": "UN1303",
-    "name": null,
+    "name": "gram metre squared per second squared per mole",
     "sources": [],
     "symbol": "g.m2.s-2.mol-1"
   },
   {
     "id": "UN1304",
-    "name": null,
+    "name": "second to the fourth ampere squared per gram per metre cubed",
     "sources": [],
     "symbol": "g-1.m-3.s4.A2"
   },
   {
     "id": "UN1305",
-    "name": null,
+    "name": "metre cubed per gram",
     "sources": [],
     "symbol": "g-1.m3"
   },
   {
     "id": "UN1306",
-    "name": null,
+    "name": "metre per hour",
     "sources": [],
     "symbol": "h-1.m"
   },
   {
     "id": "UN1307",
-    "name": null,
+    "name": "gram per pascal per metre squared per second",
     "sources": [],
     "symbol": "Pa-1.g.m-2.s-1"
   },
   {
     "id": "UN1308",
-    "name": null,
+    "name": "gram per joule",
     "sources": [],
     "symbol": "J-1.g"
   },
   {
     "id": "UN1309",
-    "name": null,
+    "name": "gram metre squared per second cubed per ampere",
     "sources": [],
     "symbol": "g.m2.s-3.A-1"
   },
@@ -2661,61 +2657,61 @@
   },
   {
     "id": "UN1310",
-    "name": null,
+    "name": "gram metre cubed per second cubed per ampere squared",
     "sources": [],
     "symbol": "g.m3.s-3.A-2"
   },
   {
     "id": "UN1311",
-    "name": null,
+    "name": "coulomb per gram",
     "sources": [],
     "symbol": "C.g-1"
   },
   {
     "id": "UN1312",
-    "name": null,
+    "name": "gram per metre squared",
     "sources": [],
     "symbol": "g.m-2"
   },
   {
     "id": "UN1313",
-    "name": null,
+    "name": "second cubed kelvin per gram per metre",
     "sources": [],
     "symbol": "g-1.m-1.s3.K"
   },
   {
     "id": "UN1314",
-    "name": null,
+    "name": "gram metre squared per second squared per kelvin per mol",
     "sources": [],
     "symbol": "g.m2.s-2.K-1.mol-1"
   },
   {
     "id": "UN1315",
-    "name": null,
+    "name": "gram per metre per second per pascal",
     "sources": [],
     "symbol": "Pa-1.g.m-1.s-1"
   },
   {
     "id": "UN1316",
-    "name": null,
+    "name": "metre per litre",
     "sources": [],
     "symbol": "l-1.m"
   },
   {
     "id": "UN1317",
-    "name": null,
+    "name": "second cubed candela per gram per metre squared",
     "sources": [],
     "symbol": "g-1.m-2.s3.cd"
   },
   {
     "id": "UN1318",
-    "name": null,
+    "name": "second cubed candela steradian per gram per metre squared",
     "sources": [],
     "symbol": "g-1.m-2.s3.cd.sr"
   },
   {
     "id": "UN1319",
-    "name": null,
+    "name": "lumen second cubed per gram per metre squared",
     "sources": [],
     "symbol": "lm.g-1.m-2.s3"
   },
@@ -2968,14 +2964,6 @@
     "symbol": "lx.(m-1)"
   },
   {
-    "id": "UN1348",
-    "name": "lux per hertz",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/hertz-1.lux"
-    ],
-    "symbol": "lx.Hz-1"
-  },
-  {
     "id": "UN1349",
     "name": "lux (metre)",
     "sources": [
@@ -3008,28 +2996,12 @@
     "symbol": "cd.s2.m-2"
   },
   {
-    "id": "UN1352",
-    "name": "candela steradian second squared per metre squared",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/metre-2.second2.candela.steradian"
-    ],
-    "symbol": "cd.sr.s2.m-2"
-  },
-  {
     "id": "UN1353",
     "name": "lumen per metre squared second (per hertz)",
     "sources": [
       "https://si-digital-framework.org/SI/units/hertz-1.lumen.metre-2.second"
     ],
     "symbol": "lm.s.m-2.(Hz-1)"
-  },
-  {
-    "id": "UN1354",
-    "name": "lux second squared",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/lux.second2"
-    ],
-    "symbol": "lx.s2"
   },
   {
     "id": "UN1355",
@@ -3040,28 +3012,12 @@
     "symbol": "lx.s.(Hz-1)"
   },
   {
-    "id": "UN1356",
-    "name": "candela steradian second per metre squared per hertz",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/hertz-1.metre-2.second.candela.steradian"
-    ],
-    "symbol": "cd.sr.s.m-2.Hz-1"
-  },
-  {
     "id": "UN1357",
     "name": "per metre squared second candela (per hertz)",
     "sources": [
       "https://si-digital-framework.org/SI/units/hertz-1.metre-2.second.candela"
     ],
     "symbol": "cd.s.m-2.(Hz-1)"
-  },
-  {
-    "id": "UN1358",
-    "name": "lumen second squared per metre squared",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/lumen.metre-2.second2"
-    ],
-    "symbol": "lm.s2.m-2"
   },
   {
     "id": "UN1359",
@@ -3190,22 +3146,6 @@
       "https://si-digital-framework.org/SI/units/lumen.metre-3.second.steradian-1"
     ],
     "symbol": "lm.s.sr-1.m-2.(m-1)"
-  },
-  {
-    "id": "UN1373",
-    "name": "lumen second squared per steradian per metre squared",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/lumen.metre-2.second2.steradian-1"
-    ],
-    "symbol": "lm.s2.sr-1.m-2"
-  },
-  {
-    "id": "UN1374",
-    "name": "lumen second per steradian per metre squared per hertz",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/hertz-1.lumen.metre-2.second.steradian-1"
-    ],
-    "symbol": "lm.s.sr-1.m-2.Hz-1"
   },
   {
     "id": "UN1375",
@@ -3777,7 +3717,7 @@
   },
   {
     "id": "UN145",
-    "name": "Acre foot  based on US survey foot",
+    "name": "Acre foot based on US survey foot",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#A"
     ],
@@ -4043,7 +3983,7 @@
     "id": "UN148",
     "name": "board foot",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.1.5, p. 9"
     ],
     "symbol": "bd_ft"
   },
@@ -4168,14 +4108,6 @@
     "symbol": "J.s-1.sr-1.m-2.(Hz-1)"
   },
   {
-    "id": "UN1494",
-    "name": "joule per steradian per metre squared",
-    "sources": [
-      "https://si-digital-framework.org/SI/units/joule.metre-2.steradian-1"
-    ],
-    "symbol": "J.sr-1.m-2"
-  },
-  {
     "id": "UN1495",
     "name": "newton per steradian per metre",
     "sources": [
@@ -4285,7 +4217,7 @@
     "sources": [
       "SI Brochure"
     ],
-    "symbol": null
+    "symbol": "var"
   },
   {
     "id": "UN1507",
@@ -4391,7 +4323,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#Q"
     ],
-    "symbol": "liq_qt"
+    "symbol": "liq_qt_{US}"
   },
   {
     "id": "UN1520",
@@ -5551,11 +5483,11 @@
   },
   {
     "id": "UN1652",
-    "name": "kilogram per kilogram",
+    "name": "gram per gram",
     "sources": [
-      "https://si-digital-framework.org/SI/units/kilogram.kilogram-1"
+      "https://si-digital-framework.org/SI/units/gram.gram-1"
     ],
-    "symbol": "kg.kg-1"
+    "symbol": "g.g-1"
   },
   {
     "id": "UN1653",
@@ -5678,6 +5610,30 @@
     "symbol": "oct"
   },
   {
+    "id": "UN1667",
+    "name": "joule per metre cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/joule.metre-3"
+    ],
+    "symbol": "J.m-3"
+  },
+  {
+    "id": "UN1668",
+    "name": "newton per metre squared",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/newton.metre-2"
+    ],
+    "symbol": "N.m-2"
+  },
+  {
+    "id": "UN1669",
+    "name": "lumen second per metre cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/lumen.metre-3.second"
+    ],
+    "symbol": "lm.s.m-3"
+  },
+  {
     "id": "UN167",
     "name": "mile per gallon (U.S.)",
     "sources": [
@@ -5686,12 +5642,151 @@
     "symbol": "mi.gal-1"
   },
   {
+    "id": "UN1671",
+    "name": "bel per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/bel.metre-1"
+    ],
+    "symbol": "B.m-1"
+  },
+  {
+    "id": "UN1672",
+    "name": "bel per kilometre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/bel.kilometre-1"
+    ],
+    "symbol": "B.km-1"
+  },
+  {
+    "id": "UN1673",
+    "name": "decibel per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/decibel.metre-1"
+    ],
+    "symbol": "dB.m-1"
+  },
+  {
+    "id": "UN1674",
+    "name": "decibel per kilometre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/decibel.kilometre-1"
+    ],
+    "symbol": "dB.km-1"
+  },
+  {
+    "id": "UN1675",
+    "name": "neper per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/neper.metre-1"
+    ],
+    "symbol": "Np.m-1"
+  },
+  {
+    "id": "UN1676",
+    "name": "neper per kilometre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/neper.kilometre-1"
+    ],
+    "symbol": "Np.km-1"
+  },
+  {
+    "id": "UN1677",
+    "name": "decibel per centimetre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/decibel.centimetre-1"
+    ],
+    "symbol": "dB.cm-1"
+  },
+  {
+    "id": "UN1678",
+    "name": "decibel per millimetre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/decibel.millimetre-1"
+    ],
+    "symbol": "dB.mm-1"
+  },
+  {
+    "id": "UN1679",
+    "name": "decibel per micrometre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/decibel.micrometre-1"
+    ],
+    "symbol": "dB.μm-1"
+  },
+  {
     "id": "UN168",
     "name": "ton (long)",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.2.1, p. 10",
+      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
     "symbol": "t"
+  },
+  {
+    "id": "UN1682",
+    "name": "parts per quadrillion",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAD928"
+    ],
+    "symbol": "ppq"
+  },
+  {
+    "id": "UN1683",
+    "name": "nanogram per kilogram",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/nanogram.kilogram-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA911"
+    ],
+    "symbol": "ng.kg-1"
+  },
+  {
+    "id": "UN1684",
+    "name": "microgram per hectogram",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/microgram.hectogram-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAD964"
+    ],
+    "symbol": "µg.hg-1"
+  },
+  {
+    "id": "UN1685",
+    "name": "pound (avoirdupois) per pound (avoirdupois)",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB388"
+    ],
+    "symbol": "lb.lb-1"
+  },
+  {
+    "id": "UN1686",
+    "name": "megapascal per bar",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA217"
+    ],
+    "symbol": "MPa.bar-1"
+  },
+  {
+    "id": "UN1687",
+    "name": "pascal per bar",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA260"
+    ],
+    "symbol": "Pa.bar-1"
+  },
+  {
+    "id": "UN1688",
+    "name": "kilopascal per bar",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA577"
+    ],
+    "symbol": "kPa.bar-1"
+  },
+  {
+    "id": "UN1689",
+    "name": "psi per psi",
+    "sources": [
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA951"
+    ],
+    "symbol": "psi.psi-1"
   },
   {
     "id": "UN169",
@@ -5699,7 +5794,92 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
-    "symbol": "t"
+    "symbol": "t_{short}"
+  },
+  {
+    "id": "UN1690",
+    "name": "volt per volt",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/volt.volt-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAD862"
+    ],
+    "symbol": "V.V-1"
+  },
+  {
+    "id": "UN1691",
+    "name": "millivolt per volt",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/millivolt.volt-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAD863"
+    ],
+    "symbol": "mV.V-1"
+  },
+  {
+    "id": "UN1692",
+    "name": "volt per millivolt",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/volt.millivolt-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAE110"
+    ],
+    "symbol": "V.mV-1"
+  },
+  {
+    "id": "UN1693",
+    "name": "volt per microvolt",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/volt.microvolt-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAE111"
+    ],
+    "symbol": "V.µV-1"
+  },
+  {
+    "id": "UN1694",
+    "name": "microvolt per volt",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/microvolt.volt-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAE114"
+    ],
+    "symbol": "µV.V-1"
+  },
+  {
+    "id": "UN1695",
+    "name": "metre per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/metre.metre-1"
+    ],
+    "symbol": "m.m-1"
+  },
+  {
+    "id": "UN1696",
+    "name": "millimetre per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/millimetre.metre-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAC001"
+    ],
+    "symbol": "mm.m-1"
+  },
+  {
+    "id": "UN1697",
+    "name": "micrometre per metre",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/micrometre.metre-1",
+      "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAC002"
+    ],
+    "symbol": "µm.m-1"
+  },
+  {
+    "id": "UN1698",
+    "name": "one",
+    "sources": [],
+    "symbol": ""
+  },
+  {
+    "id": "UN1699",
+    "name": "centimetre per gram second",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.centimetre.second"
+    ],
+    "symbol": "g-1.cm.s"
   },
   {
     "id": "UN17",
@@ -5718,6 +5898,86 @@
     "symbol": "slug"
   },
   {
+    "id": "UN1700",
+    "name": "candela per gram per metre cubed second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-3.second3.candela"
+    ],
+    "symbol": "cd.g-1.m-3.s3"
+  },
+  {
+    "id": "UN1701",
+    "name": "candela steradian per gram per metre cubed second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-3.second3.candela.steradian"
+    ],
+    "symbol": "cd.sr.g-1.m-3.s3"
+  },
+  {
+    "id": "UN1702",
+    "name": "lumen per gram per metre cubed second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/lumen.gram-1.metre-3.second3"
+    ],
+    "symbol": "lm.g-1.m-3.s3"
+  },
+  {
+    "id": "UN1703",
+    "name": "candela per metre squared per gram second to the power of 4",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-2.second4.candela"
+    ],
+    "symbol": "cd.m-2.g-1.s4"
+  },
+  {
+    "id": "UN1704",
+    "name": "candela steradian per gram per metre squared second to the power of 4",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-2.second4.candela.steradian"
+    ],
+    "symbol": "cd.sr.g-1.m-2.s4"
+  },
+  {
+    "id": "UN1705",
+    "name": "candela steradian per hertz per gram per metre squared second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/hertz-1.gram-1.metre-2.second3.candela.steradian"
+    ],
+    "symbol": "cd.sr.Hz-1.g-1.m-2.s3"
+  },
+  {
+    "id": "UN1706",
+    "name": "candela per hertz per gram per metre squared second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/hertz-1.gram-1.metre-2.second3.candela"
+    ],
+    "symbol": "cd.Hz-1.g-1.m-2.s3"
+  },
+  {
+    "id": "UN1707",
+    "name": "lumen per gram per metre squared second to the power of 4",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/lumen.gram-1.metre-2.second4"
+    ],
+    "symbol": "lm.g-1.m-2.s4"
+  },
+  {
+    "id": "UN1708",
+    "name": "lumen per hertz per gram per metre squared second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/hertz-1.lumen.gram-1.metre-2.second3"
+    ],
+    "symbol": "lm.Hz-1.g-1.m-2.s3"
+  },
+  {
+    "id": "UN1709",
+    "name": "candela per metre per gram second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-1.second3.candela"
+    ],
+    "symbol": "cd.m-1.g-1.s3"
+  },
+  {
     "id": "UN171",
     "name": "pound (avoirdupois)",
     "sources": [
@@ -5726,12 +5986,132 @@
     "symbol": "lb"
   },
   {
+    "id": "UN1710",
+    "name": "candela steradian per gram per metre second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram-1.metre-1.second3.candela.steradian"
+    ],
+    "symbol": "cd.sr.g-1.m-1.s3"
+  },
+  {
+    "id": "UN1711",
+    "name": "lumen per gram per metre second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/lumen.gram-1.metre-1.second3"
+    ],
+    "symbol": "lm.g-1.m-1.s3"
+  },
+  {
+    "id": "UN1712",
+    "name": "gram metre squared per second cubed per steradian",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre2.second-3.steradian-1"
+    ],
+    "symbol": "g.m2.s-3.sr-1"
+  },
+  {
+    "id": "UN1713",
+    "name": "gram per second cubed per steradian",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.second-3.steradian-1"
+    ],
+    "symbol": "g.s-3.sr-1"
+  },
+  {
+    "id": "UN1714",
+    "name": "gram metre squared per second squared per steradian",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre2.second-2.steradian-1"
+    ],
+    "symbol": "g.m2.s-2.sr-1"
+  },
+  {
+    "id": "UN1715",
+    "name": "gram metre squared per second",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre2.second-1"
+    ],
+    "symbol": "g.m2.s-1"
+  },
+  {
+    "id": "UN1716",
+    "name": "gram per steradian per second squared",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.second-2.steradian-1"
+    ],
+    "symbol": "g.sr-1.s-2"
+  },
+  {
+    "id": "UN1717",
+    "name": "gram metre per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre.second-3"
+    ],
+    "symbol": "g.m.s-3"
+  },
+  {
+    "id": "UN1718",
+    "name": "gram metre per steradian per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre.second-3.steradian-1"
+    ],
+    "symbol": "g.m.sr-1.s-3"
+  },
+  {
+    "id": "UN1719",
+    "name": "gram per metre per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre-1.second-3"
+    ],
+    "symbol": "g.m-1.s-3"
+  },
+  {
     "id": "UN172",
-    "name": "ounce (troy or apothecary)",
+    "name": "ounce (troy)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#O"
     ],
-    "symbol": "oz"
+    "symbol": "oz_{tr}"
+  },
+  {
+    "id": "UN1720",
+    "name": "gram per metre squared per second squared",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre-2.second-2"
+    ],
+    "symbol": "g.m-2.s-2"
+  },
+  {
+    "id": "UN1721",
+    "name": "gram per steradian per metre per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre-1.second-3.steradian-1"
+    ],
+    "symbol": "g.sr-1.m-1.s-3"
+  },
+  {
+    "id": "UN1722",
+    "name": "gram metre cubed per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre3.second-3"
+    ],
+    "symbol": "g.m3.s-3"
+  },
+  {
+    "id": "UN1723",
+    "name": "gram metre cubed per steradian per second cubed",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre3.second-3.steradian-1"
+    ],
+    "symbol": "g.m3.sr-1.s-3"
+  },
+  {
+    "id": "UN1724",
+    "name": "gram metre cubed per second squared",
+    "sources": [
+      "https://si-digital-framework.org/SI/units/gram.metre3.second-2"
+    ],
+    "symbol": "g.m3.s-2"
   },
   {
     "id": "UN173",
@@ -5745,9 +6125,9 @@
     "id": "UN174",
     "name": "pound foot",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.2.2, p. 11"
     ],
-    "symbol": "lb.ft "
+    "symbol": "lb.ft"
   },
   {
     "id": "UN175",
@@ -5755,7 +6135,7 @@
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#T"
     ],
-    "symbol": "t.yd-3"
+    "symbol": "t_{short}.yd-3"
   },
   {
     "id": "UN176",
@@ -5785,7 +6165,7 @@
     "id": "UN179",
     "name": "pound foot per second",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.2.5, p. 11"
     ],
     "symbol": "lb.ft.s-1"
   },
@@ -5799,7 +6179,7 @@
   },
   {
     "id": "UN180",
-    "name": "pound foot squared",
+    "name": "pound (avoirdupois) foot squared",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#P"
     ],
@@ -6001,7 +6381,7 @@
     "id": "UN202",
     "name": "horsepower hour",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.2.12, p. 12"
     ],
     "symbol": "hp.h"
   },
@@ -6071,9 +6451,9 @@
   },
   {
     "id": "UN210",
-    "name": "reciprocal degree Fahrenheit ",
+    "name": "reciprocal degree Fahrenheit",
     "sources": [
-      "NIST Special Publication 1038"
+      "NIST Special Publication 1038; 5.3.2, p. 13"
     ],
     "symbol": "°F-1"
   },
@@ -10931,7 +11311,7 @@
   },
   {
     "id": "UN76",
-    "name": "abcoulomb (EMU unit of charge) ",
+    "name": "abcoulomb (EMU unit of charge)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#A"
     ],
@@ -12547,11 +12927,11 @@
   },
   {
     "id": "UN941",
-    "name": "cubic yard  ",
+    "name": "cubic yard",
     "sources": [
-      "NIST Special Publication 1039"
+      "NIST Special Publication 1038; 5.1.5, p. 9"
     ],
-    "symbol": "yd3 "
+    "symbol": "yd3"
   },
   {
     "id": "UN942",
@@ -12715,7 +13095,7 @@
   },
   {
     "id": "UN960",
-    "name": "abmho (EMU unit of conductance) ",
+    "name": "abmho (EMU unit of conductance)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#A"
     ],
@@ -12723,7 +13103,7 @@
   },
   {
     "id": "UN961",
-    "name": "abohm (EMU unit of resistance) ",
+    "name": "abohm (EMU unit of resistance)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#A"
     ],
@@ -12771,7 +13151,7 @@
   },
   {
     "id": "UN967",
-    "name": "abvolt (EMU unit of electric potential) ",
+    "name": "abvolt (EMU unit of electric potential)",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#A"
     ],
@@ -12963,11 +13343,11 @@
   },
   {
     "id": "UN989",
-    "name": "British thermal unit (IT) per pound",
+    "name": "British thermal unit (IT) per minute",
     "sources": [
       "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8#B"
     ],
-    "symbol": "Btu_{IT}.lb-1"
+    "symbol": "Btu_{IT}.min-1"
   },
   {
     "id": "UN99",

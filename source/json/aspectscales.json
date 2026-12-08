@@ -667,6 +667,27 @@
   {
     "aspect_id": "AS103",
     "name": null,
+    "scale_id": "SC1162",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS103",
+    "name": null,
+    "scale_id": "SC1163",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS103",
+    "name": null,
+    "scale_id": "SC1202",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS103",
+    "name": null,
     "scale_id": "SC1220",
     "sources": [],
     "symbol": null
@@ -707,79 +728,72 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS104",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC5",
+    "scale_id": "SC1515",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS104",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC63",
+    "scale_id": "SC1516",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS104",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC69",
+    "scale_id": "SC957",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS105",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC24",
+    "scale_id": "SC958",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS105",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC5",
+    "scale_id": "SC959",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS105",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC62",
+    "scale_id": "SC960",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS105",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC63",
+    "scale_id": "SC961",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS105",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC69",
+    "scale_id": "SC962",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS106",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC838",
+    "scale_id": "SC980",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS106",
+    "aspect_id": "AS103",
     "name": null,
-    "scale_id": "SC839",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS106",
-    "name": null,
-    "scale_id": "SC841",
+    "scale_id": "SC981",
     "sources": [],
     "symbol": null
   },
@@ -1204,97 +1218,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1011",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1202",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1318",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1339",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1340",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1343",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1344",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1515",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS111",
-    "name": null,
-    "scale_id": "SC1516",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS112",
-    "name": null,
-    "scale_id": "SC1142",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS112",
-    "name": null,
-    "scale_id": "SC1214",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS112",
-    "name": null,
-    "scale_id": "SC1217",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS112",
     "name": null,
     "scale_id": "SC1605",
@@ -1556,56 +1479,14 @@
   {
     "aspect_id": "AS121",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS121",
+    "name": null,
     "scale_id": "SC8",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1011",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1318",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1339",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1340",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1343",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS126",
-    "name": null,
-    "scale_id": "SC1344",
     "sources": [],
     "symbol": null
   },
@@ -1627,27 +1508,6 @@
     "aspect_id": "AS127",
     "name": null,
     "scale_id": "SC1178",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS128",
-    "name": null,
-    "scale_id": "SC1141",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS128",
-    "name": null,
-    "scale_id": "SC941",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS128",
-    "name": null,
-    "scale_id": "SC942",
     "sources": [],
     "symbol": null
   },
@@ -1696,13 +1556,6 @@
   {
     "aspect_id": "AS13",
     "name": null,
-    "scale_id": "SC12",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS13",
-    "name": null,
     "scale_id": "SC1274",
     "sources": [],
     "symbol": null
@@ -1732,6 +1585,13 @@
     "aspect_id": "AS13",
     "name": null,
     "scale_id": "SC1310",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS13",
+    "name": null,
+    "scale_id": "SC1607",
     "sources": [],
     "symbol": null
   },
@@ -1913,13 +1773,6 @@
   {
     "aspect_id": "AS13",
     "name": null,
-    "scale_id": "SC45",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS13",
-    "name": null,
     "scale_id": "SC846",
     "sources": [],
     "symbol": null
@@ -1963,6 +1816,13 @@
     "aspect_id": "AS130",
     "name": null,
     "scale_id": "SC947",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS130",
+    "name": null,
+    "scale_id": "SC948",
     "sources": [],
     "symbol": null
   },
@@ -2060,6 +1920,13 @@
   {
     "aspect_id": "AS133",
     "name": null,
+    "scale_id": "SC1124",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS133",
+    "name": null,
     "scale_id": "SC1151",
     "sources": [],
     "symbol": null
@@ -2088,13 +1955,6 @@
   {
     "aspect_id": "AS134",
     "name": null,
-    "scale_id": "SC1119",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS134",
-    "name": null,
     "scale_id": "SC1120",
     "sources": [],
     "symbol": null
@@ -2110,13 +1970,6 @@
     "aspect_id": "AS134",
     "name": null,
     "scale_id": "SC1159",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS134",
-    "name": null,
-    "scale_id": "SC1176",
     "sources": [],
     "symbol": null
   },
@@ -2193,6 +2046,34 @@
   {
     "aspect_id": "AS135",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS135",
+    "name": null,
+    "scale_id": "SC1789",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS135",
+    "name": null,
+    "scale_id": "SC1790",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS135",
+    "name": null,
+    "scale_id": "SC1791",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS135",
+    "name": null,
     "scale_id": "SC8",
     "sources": [],
     "symbol": null
@@ -2263,6 +2144,13 @@
   {
     "aspect_id": "AS136",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS136",
+    "name": null,
     "scale_id": "SC8",
     "sources": [],
     "symbol": null
@@ -2327,6 +2215,13 @@
     "aspect_id": "AS137",
     "name": null,
     "scale_id": "SC1738",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS137",
+    "name": null,
+    "scale_id": "SC1788",
     "sources": [],
     "symbol": null
   },
@@ -2474,6 +2369,13 @@
     "aspect_id": "AS14",
     "name": null,
     "scale_id": "SC1350",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS14",
+    "name": null,
+    "scale_id": "SC1636",
     "sources": [],
     "symbol": null
   },
@@ -2648,13 +2550,6 @@
   {
     "aspect_id": "AS14",
     "name": null,
-    "scale_id": "SC46",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS14",
-    "name": null,
     "scale_id": "SC850",
     "sources": [],
     "symbol": null
@@ -2765,55 +2660,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC43",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC58",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC884",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC948",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC949",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC971",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS140",
-    "name": null,
-    "scale_id": "SC972",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS141",
     "name": null,
     "scale_id": "SC1285",
@@ -2831,6 +2677,20 @@
     "aspect_id": "AS141",
     "name": null,
     "scale_id": "SC1305",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS148",
+    "name": null,
+    "scale_id": "SC1002",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS148",
+    "name": null,
+    "scale_id": "SC1003",
     "sources": [],
     "symbol": null
   },
@@ -2863,142 +2723,23 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1007",
+    "aspect_id": "AS150",
+    "name": "",
+    "scale_id": "SC1758",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1037",
+    "aspect_id": "AS150",
+    "name": "",
+    "scale_id": "SC1759",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1060",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1061",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1062",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1067",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1101",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC13",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1315",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1347",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1348",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1349",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC1350",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC347",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC348",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC46",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC852",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC853",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC855",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS15",
-    "name": null,
-    "scale_id": "SC860",
+    "aspect_id": "AS150",
+    "name": "",
+    "scale_id": "SC1760",
     "sources": [],
     "symbol": null
   },
@@ -3075,6 +2816,41 @@
   {
     "aspect_id": "AS151",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS151",
+    "name": null,
+    "scale_id": "SC1792",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS151",
+    "name": null,
+    "scale_id": "SC1793",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS151",
+    "name": null,
+    "scale_id": "SC1794",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS151",
+    "name": null,
+    "scale_id": "SC1795",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS151",
+    "name": null,
     "scale_id": "SC8",
     "sources": [],
     "symbol": null
@@ -3131,84 +2907,14 @@
   {
     "aspect_id": "AS153",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS153",
+    "name": null,
     "scale_id": "SC8",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS155",
-    "name": "",
-    "scale_id": "SC1730",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1011",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1202",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1318",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1339",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1340",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1343",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1344",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1515",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS157",
-    "name": null,
-    "scale_id": "SC1516",
     "sources": [],
     "symbol": null
   },
@@ -3250,13 +2956,6 @@
   {
     "aspect_id": "AS159",
     "name": null,
-    "scale_id": "SC1129",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS159",
-    "name": null,
     "scale_id": "SC1198",
     "sources": [],
     "symbol": null
@@ -3265,6 +2964,48 @@
     "aspect_id": "AS159",
     "name": null,
     "scale_id": "SC1199",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1805",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1806",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1807",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1808",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1809",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS159",
+    "name": null,
+    "scale_id": "SC1810",
     "sources": [],
     "symbol": null
   },
@@ -3670,35 +3411,7 @@
   {
     "aspect_id": "AS160",
     "name": null,
-    "scale_id": "SC1030",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS160",
-    "name": null,
     "scale_id": "SC1117",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS160",
-    "name": null,
-    "scale_id": "SC1179",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS160",
-    "name": null,
-    "scale_id": "SC1180",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS160",
-    "name": null,
-    "scale_id": "SC1181",
     "sources": [],
     "symbol": null
   },
@@ -3747,6 +3460,13 @@
   {
     "aspect_id": "AS162",
     "name": null,
+    "scale_id": "SC1065",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS162",
+    "name": null,
     "scale_id": "SC1068",
     "sources": [],
     "symbol": null
@@ -3754,14 +3474,7 @@
   {
     "aspect_id": "AS162",
     "name": null,
-    "scale_id": "SC1142",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS162",
-    "name": null,
-    "scale_id": "SC1214",
+    "scale_id": "SC1605",
     "sources": [],
     "symbol": null
   },
@@ -3776,27 +3489,6 @@
     "aspect_id": "AS162",
     "name": null,
     "scale_id": "SC956",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS163",
-    "name": null,
-    "scale_id": "SC1136",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS163",
-    "name": null,
-    "scale_id": "SC1137",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS163",
-    "name": null,
-    "scale_id": "SC864",
     "sources": [],
     "symbol": null
   },
@@ -3824,112 +3516,7 @@
   {
     "aspect_id": "AS164",
     "name": null,
-    "scale_id": "SC45",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS166",
-    "name": null,
-    "scale_id": "SC1002",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS166",
-    "name": null,
-    "scale_id": "SC1003",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS166",
-    "name": null,
-    "scale_id": "SC1172",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS166",
-    "name": null,
-    "scale_id": "SC1173",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC1162",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC1163",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC957",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC958",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC959",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC960",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC961",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC962",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC980",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS167",
-    "name": null,
-    "scale_id": "SC981",
+    "scale_id": "SC1607",
     "sources": [],
     "symbol": null
   },
@@ -4018,181 +3605,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1009",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1024",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1272",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1273",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1277",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1307",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC1308",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC14",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC31",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC47",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC865",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC866",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC867",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC868",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC869",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC870",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC931",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC932",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC933",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC934",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC935",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC963",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC964",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC965",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS17",
-    "name": null,
-    "scale_id": "SC966",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS171",
     "name": null,
     "scale_id": "SC1092",
@@ -4237,7 +3649,7 @@
   {
     "aspect_id": "AS172",
     "name": null,
-    "scale_id": "SC1217",
+    "scale_id": "SC1605",
     "sources": [],
     "symbol": null
   },
@@ -4265,14 +3677,14 @@
   {
     "aspect_id": "AS174",
     "name": null,
-    "scale_id": "SC1142",
+    "scale_id": "SC1065",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS174",
     "name": null,
-    "scale_id": "SC1214",
+    "scale_id": "SC1605",
     "sources": [],
     "symbol": null
   },
@@ -4354,254 +3766,44 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS18",
+    "aspect_id": "AS180",
     "name": null,
-    "scale_id": "SC1009",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1053",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1054",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1055",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1272",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1273",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1277",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1307",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC1308",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC14",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC31",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC47",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC865",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC866",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC867",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC868",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC869",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC870",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC931",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC932",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC933",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC934",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC935",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC963",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC964",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC965",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS18",
-    "name": null,
-    "scale_id": "SC966",
+    "scale_id": "SC1718",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS180",
     "name": null,
-    "scale_id": "SC1409",
+    "scale_id": "SC1719",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS180",
     "name": null,
-    "scale_id": "SC1410",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS180",
-    "name": null,
-    "scale_id": "SC1411",
+    "scale_id": "SC1756",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS181",
     "name": null,
-    "scale_id": "SC1141",
+    "scale_id": "SC1636",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS181",
     "name": null,
-    "scale_id": "SC1517",
+    "scale_id": "SC1754",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS181",
     "name": null,
-    "scale_id": "SC46",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS186",
-    "name": null,
-    "scale_id": "SC1142",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS186",
-    "name": null,
-    "scale_id": "SC1214",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS186",
-    "name": null,
-    "scale_id": "SC1217",
+    "scale_id": "SC1755",
     "sources": [],
     "symbol": null
   },
@@ -4993,55 +4195,6 @@
   {
     "aspect_id": "AS193",
     "name": null,
-    "scale_id": "SC1216",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS193",
-    "name": null,
-    "scale_id": "SC1219",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS193",
-    "name": null,
-    "scale_id": "SC1234",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS193",
-    "name": null,
-    "scale_id": "SC1351",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS193",
-    "name": "illuminance per unit frequency",
-    "scale_id": "SC1425",
-    "sources": [],
-    "symbol": "E_{\\mathrm{V},\\nu}"
-  },
-  {
-    "aspect_id": "AS193",
-    "name": "illuminance per unit frequency",
-    "scale_id": "SC1426",
-    "sources": [],
-    "symbol": "E_{\\mathrm{V},\\nu}"
-  },
-  {
-    "aspect_id": "AS193",
-    "name": "illuminance per unit frequency",
-    "scale_id": "SC1428",
-    "sources": [],
-    "symbol": "E_{\\mathrm{V},\\nu}"
-  },
-  {
-    "aspect_id": "AS193",
-    "name": null,
     "scale_id": "SC1430",
     "sources": [],
     "symbol": null
@@ -5062,127 +4215,8 @@
   },
   {
     "aspect_id": "AS193",
-    "name": "illuminance per unit frequency",
-    "scale_id": "SC1434",
-    "sources": [],
-    "symbol": "E_{\\mathrm{V},\\nu}"
-  },
-  {
-    "aspect_id": "AS193",
-    "name": null,
-    "scale_id": "SC1435",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS193",
     "name": null,
     "scale_id": "SC1669",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1299",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1301",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1303",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1304",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1352",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1353",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1354",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1355",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1356",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1413",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1414",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS194",
-    "name": null,
-    "scale_id": "SC1415",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS195",
-    "name": null,
-    "scale_id": "SC1410",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS195",
-    "name": null,
-    "scale_id": "SC1411",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS195",
-    "name": null,
-    "scale_id": "SC1437",
     "sources": [],
     "symbol": null
   },
@@ -5203,13 +4237,6 @@
   {
     "aspect_id": "AS195",
     "name": null,
-    "scale_id": "SC1443",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS195",
-    "name": null,
     "scale_id": "SC1444",
     "sources": [],
     "symbol": null
@@ -5218,20 +4245,6 @@
     "aspect_id": "AS195",
     "name": null,
     "scale_id": "SC1670",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS196",
-    "name": null,
-    "scale_id": "SC1447",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS196",
-    "name": null,
-    "scale_id": "SC1448",
     "sources": [],
     "symbol": null
   },
@@ -5258,41 +4271,6 @@
   },
   {
     "aspect_id": "AS197",
-    "name": "luminance dose per unit frequency",
-    "scale_id": "SC1409",
-    "sources": [],
-    "symbol": "L_{\\mathrm{V,t},\\nu}"
-  },
-  {
-    "aspect_id": "AS197",
-    "name": "luminance dose per unit frequency",
-    "scale_id": "SC1410",
-    "sources": [],
-    "symbol": "L_{\\mathrm{V,t},\\nu}"
-  },
-  {
-    "aspect_id": "AS197",
-    "name": "luminance dose per unit frequency",
-    "scale_id": "SC1411",
-    "sources": [],
-    "symbol": "L_{\\mathrm{V,t},\\nu}"
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
-    "scale_id": "SC1438",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
-    "scale_id": "SC1439",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
     "name": null,
     "scale_id": "SC1440",
     "sources": [],
@@ -5301,42 +4279,7 @@
   {
     "aspect_id": "AS197",
     "name": null,
-    "scale_id": "SC1443",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
     "scale_id": "SC1444",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
-    "scale_id": "SC1445",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
-    "name": "luminance dose per unit frequency",
-    "scale_id": "SC1459",
-    "sources": [],
-    "symbol": "L_{\\mathrm{V,t},\\nu}"
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
-    "scale_id": "SC1460",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS197",
-    "name": null,
-    "scale_id": "SC1461",
     "sources": [],
     "symbol": null
   },
@@ -5351,27 +4294,6 @@
     "aspect_id": "AS197",
     "name": null,
     "scale_id": "SC1671",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS198",
-    "name": null,
-    "scale_id": "SC1425",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS198",
-    "name": null,
-    "scale_id": "SC1426",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS198",
-    "name": null,
-    "scale_id": "SC1428",
     "sources": [],
     "symbol": null
   },
@@ -5505,13 +4427,6 @@
     "aspect_id": "AS2",
     "name": null,
     "scale_id": "SC1153",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS2",
-    "name": null,
-    "scale_id": "SC1155",
     "sources": [],
     "symbol": null
   },
@@ -5896,34 +4811,6 @@
   {
     "aspect_id": "AS202",
     "name": null,
-    "scale_id": "SC1416",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS202",
-    "name": null,
-    "scale_id": "SC1417",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS202",
-    "name": null,
-    "scale_id": "SC1418",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS202",
-    "name": null,
-    "scale_id": "SC1433",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS202",
-    "name": null,
     "scale_id": "SC1680",
     "sources": [],
     "symbol": null
@@ -6062,41 +4949,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS205",
-    "name": null,
-    "scale_id": "SC8",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS206",
-    "name": null,
-    "scale_id": "SC14",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS206",
-    "name": null,
-    "scale_id": "SC31",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS206",
-    "name": null,
-    "scale_id": "SC47",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS207",
-    "name": null,
-    "scale_id": "SC14",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS207",
     "name": null,
     "scale_id": "SC1521",
@@ -6121,20 +4973,6 @@
     "aspect_id": "AS207",
     "name": null,
     "scale_id": "SC1524",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS207",
-    "name": null,
-    "scale_id": "SC31",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS207",
-    "name": null,
-    "scale_id": "SC47",
     "sources": [],
     "symbol": null
   },
@@ -7660,13 +6498,6 @@
   {
     "aspect_id": "AS223",
     "name": null,
-    "scale_id": "SC1214",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS223",
-    "name": null,
     "scale_id": "SC1549",
     "sources": [],
     "symbol": null
@@ -7931,34 +6762,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS229",
-    "name": null,
-    "scale_id": "SC1549",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS229",
-    "name": null,
-    "scale_id": "SC1551",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS229",
-    "name": null,
-    "scale_id": "SC1552",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS229",
-    "name": null,
-    "scale_id": "SC1553",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS23",
     "name": null,
     "scale_id": "SC1012",
@@ -8190,118 +6993,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1554",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1555",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1556",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1557",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1620",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1621",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1622",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS230",
-    "name": null,
-    "scale_id": "SC1623",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1525",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1526",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1527",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1528",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1650",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1651",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1652",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS231",
-    "name": null,
-    "scale_id": "SC1653",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS232",
     "name": null,
     "scale_id": "SC1568",
@@ -8361,13 +7052,6 @@
     "aspect_id": "AS233",
     "name": null,
     "scale_id": "SC1630",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS234",
-    "name": null,
-    "scale_id": "SC1142",
     "sources": [],
     "symbol": null
   },
@@ -8459,13 +7143,6 @@
     "aspect_id": "AS235",
     "name": null,
     "scale_id": "SC1580",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS235",
-    "name": null,
-    "scale_id": "SC1581",
     "sources": [],
     "symbol": null
   },
@@ -8701,69 +7378,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS238",
-    "name": null,
-    "scale_id": "SC1589",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS238",
-    "name": null,
-    "scale_id": "SC1590",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS238",
-    "name": null,
-    "scale_id": "SC1592",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC1141",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC1517",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC1637",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC1638",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC1639",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS239",
-    "name": null,
-    "scale_id": "SC46",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS24",
     "name": null,
     "scale_id": "SC1016",
@@ -8991,223 +7605,6 @@
     "aspect_id": "AS24",
     "name": null,
     "scale_id": "SC925",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC12",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC1564",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC1665",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC1666",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC1667",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS240",
-    "name": null,
-    "scale_id": "SC45",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS241",
-    "name": null,
-    "scale_id": "SC1549",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS241",
-    "name": null,
-    "scale_id": "SC1551",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS241",
-    "name": null,
-    "scale_id": "SC1552",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS241",
-    "name": null,
-    "scale_id": "SC1553",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1554",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1555",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1556",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1557",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1620",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1621",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1622",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS242",
-    "name": null,
-    "scale_id": "SC1623",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1525",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1526",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1527",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1528",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1650",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1651",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1652",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS243",
-    "name": null,
-    "scale_id": "SC1653",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS245",
-    "name": null,
-    "scale_id": "SC1357",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS245",
-    "name": null,
-    "scale_id": "SC1358",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS245",
-    "name": null,
-    "scale_id": "SC1593",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS245",
-    "name": null,
-    "scale_id": "SC1594",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS245",
-    "name": null,
-    "scale_id": "SC8",
     "sources": [],
     "symbol": null
   },
@@ -9599,35 +7996,91 @@
   {
     "aspect_id": "AS250",
     "name": null,
+    "scale_id": "SC1788",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS250",
+    "name": null,
     "scale_id": "SC8",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS251",
-    "name": "",
+    "name": null,
     "scale_id": "SC1729",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS251",
-    "name": "",
+    "name": null,
     "scale_id": "SC1731",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS251",
-    "name": "",
+    "name": null,
+    "scale_id": "SC1757",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS251",
+    "name": null,
+    "scale_id": "SC1761",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS251",
+    "name": null,
+    "scale_id": "SC1762",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS251",
+    "name": null,
+    "scale_id": "SC1781",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS251",
+    "name": null,
     "scale_id": "SC817",
     "sources": [],
     "symbol": null
   },
   {
     "aspect_id": "AS251",
-    "name": "",
+    "name": null,
     "scale_id": "SC818",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS252",
+    "name": null,
+    "scale_id": "SC1730",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS252",
+    "name": null,
+    "scale_id": "SC1752",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS252",
+    "name": null,
+    "scale_id": "SC1753",
     "sources": [],
     "symbol": null
   },
@@ -9660,6 +8113,230 @@
     "symbol": null
   },
   {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1763",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1764",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1765",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1766",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1767",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1768",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1769",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1770",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1771",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1785",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1786",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS253",
+    "name": null,
+    "scale_id": "SC1787",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1772",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1773",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1774",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1775",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1778",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1779",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS255",
+    "name": null,
+    "scale_id": "SC1780",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS257",
+    "name": null,
+    "scale_id": "SC1782",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS257",
+    "name": null,
+    "scale_id": "SC1783",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS257",
+    "name": null,
+    "scale_id": "SC1784",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC1796",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC1797",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC1798",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC1799",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC1800",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS258",
+    "name": null,
+    "scale_id": "SC8",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS259",
+    "name": null,
+    "scale_id": "SC1801",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS259",
+    "name": null,
+    "scale_id": "SC1802",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS259",
+    "name": null,
+    "scale_id": "SC1803",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS259",
+    "name": null,
+    "scale_id": "SC8",
+    "sources": [],
+    "symbol": null
+  },
+  {
     "aspect_id": "AS26",
     "name": null,
     "scale_id": "SC1131",
@@ -9669,14 +8346,7 @@
   {
     "aspect_id": "AS26",
     "name": null,
-    "scale_id": "SC1160",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS26",
-    "name": null,
-    "scale_id": "SC1255",
+    "scale_id": "SC1254",
     "sources": [],
     "symbol": null
   },
@@ -9884,9 +8554,72 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS27",
+    "aspect_id": "AS260",
     "name": null,
-    "scale_id": "SC1031",
+    "scale_id": "SC1030",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS260",
+    "name": null,
+    "scale_id": "SC1179",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS260",
+    "name": null,
+    "scale_id": "SC1180",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS260",
+    "name": null,
+    "scale_id": "SC1181",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC1254",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC1300",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC1813",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC1814",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC21",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS261",
+    "name": null,
+    "scale_id": "SC54",
     "sources": [],
     "symbol": null
   },
@@ -9908,6 +8641,20 @@
     "aspect_id": "AS27",
     "name": null,
     "scale_id": "SC1302",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS27",
+    "name": null,
+    "scale_id": "SC1811",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS27",
+    "name": null,
+    "scale_id": "SC1812",
     "sources": [],
     "symbol": null
   },
@@ -12189,13 +10936,6 @@
   {
     "aspect_id": "AS38",
     "name": null,
-    "scale_id": "SC1064",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS38",
-    "name": null,
     "scale_id": "SC1074",
     "sources": [],
     "symbol": null
@@ -12742,20 +11482,6 @@
   {
     "aspect_id": "AS42",
     "name": null,
-    "scale_id": "SC1124",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS42",
-    "name": null,
-    "scale_id": "SC1176",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS42",
-    "name": null,
     "scale_id": "SC1215",
     "sources": [],
     "symbol": null
@@ -13202,139 +11928,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1011",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1318",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1339",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1340",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1343",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC1344",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC980",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS55",
-    "name": null,
-    "scale_id": "SC981",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1011",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1202",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1220",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1318",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1339",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1340",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1343",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1344",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1515",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS56",
-    "name": null,
-    "scale_id": "SC1516",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS58",
     "name": null,
     "scale_id": "SC882",
@@ -13426,48 +12019,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1416",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1417",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1418",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1419",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1420",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS6",
-    "name": null,
-    "scale_id": "SC1421",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS60",
     "name": null,
     "scale_id": "SC883",
@@ -13485,6 +12036,69 @@
     "aspect_id": "AS60",
     "name": null,
     "scale_id": "SC911",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC43",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC58",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC884",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC949",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC971",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS61",
+    "name": null,
+    "scale_id": "SC972",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS63",
+    "name": null,
+    "scale_id": "SC1636",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS63",
+    "name": null,
+    "scale_id": "SC941",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS63",
+    "name": null,
+    "scale_id": "SC942",
     "sources": [],
     "symbol": null
   },
@@ -14114,6 +12728,13 @@
   {
     "aspect_id": "AS82",
     "name": null,
+    "scale_id": "SC1136",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS82",
+    "name": null,
     "scale_id": "SC842",
     "sources": [],
     "symbol": null
@@ -14143,6 +12764,20 @@
     "aspect_id": "AS83",
     "name": null,
     "scale_id": "SC845",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS84",
+    "name": null,
+    "scale_id": "SC1136",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "aspect_id": "AS84",
+    "name": null,
+    "scale_id": "SC1137",
     "sources": [],
     "symbol": null
   },
@@ -14234,41 +12869,6 @@
     "aspect_id": "AS85",
     "name": null,
     "scale_id": "SC903",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS86",
-    "name": null,
-    "scale_id": "SC1357",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS86",
-    "name": null,
-    "scale_id": "SC1358",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS86",
-    "name": null,
-    "scale_id": "SC1593",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS86",
-    "name": null,
-    "scale_id": "SC1594",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS86",
-    "name": null,
-    "scale_id": "SC8",
     "sources": [],
     "symbol": null
   },
@@ -14406,20 +13006,6 @@
     "symbol": null
   },
   {
-    "aspect_id": "AS92",
-    "name": null,
-    "scale_id": "SC2",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS92",
-    "name": null,
-    "scale_id": "SC771",
-    "sources": [],
-    "symbol": null
-  },
-  {
     "aspect_id": "AS93",
     "name": null,
     "scale_id": "SC1219",
@@ -14513,75 +13099,12 @@
   {
     "aspect_id": "AS94",
     "name": null,
-    "scale_id": "SC8",
+    "scale_id": "SC1788",
     "sources": [],
     "symbol": null
   },
   {
-    "aspect_id": "AS96",
-    "name": null,
-    "scale_id": "SC1357",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS96",
-    "name": null,
-    "scale_id": "SC1358",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS96",
-    "name": null,
-    "scale_id": "SC1593",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS96",
-    "name": null,
-    "scale_id": "SC1594",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS96",
-    "name": null,
-    "scale_id": "SC8",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS99",
-    "name": null,
-    "scale_id": "SC1357",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS99",
-    "name": null,
-    "scale_id": "SC1358",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS99",
-    "name": null,
-    "scale_id": "SC1593",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS99",
-    "name": null,
-    "scale_id": "SC1594",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "aspect_id": "AS99",
+    "aspect_id": "AS94",
     "name": null,
     "scale_id": "SC8",
     "sources": [],
