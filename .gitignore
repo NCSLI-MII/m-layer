@@ -166,3 +166,4 @@ cython_debug/
 
 # Locally generated audit reports (CI uploads them as artifacts)
 reports/
+dist/

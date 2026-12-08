@@ -8,20 +8,16 @@ on:
       - "*.py"
       - "pyproject.toml"
       - "uv.lock"
-      - "tests/**"
       - ".github/workflows/mlayer-source-audit.yml"
   push:
     branches:
       - main
-    tags:
-      - "v*"
     paths:
       - "source/**"
       - "tools/**"
       - "*.py"
       - "pyproject.toml"
       - "uv.lock"
-      - "tests/**"
       - ".github/workflows/mlayer-source-audit.yml"
   workflow_dispatch:
     inputs:
@@ -64,13 +60,7 @@ jobs:
         uses: astral-sh/setup-uv@v7
 
       - name: Install dependencies
-        run: uv sync --frozen --all-groups
-
-      - name: Lint (errors only)
-        run: uv run ruff check --select E9,F63,F7,F82,F811 --output-format github .
-
-      - name: Tests (manifest consistency, parser, comparisons)
-        run: uv run pytest -q
+        run: uv sync --frozen
 
       - name: Resolve audit inputs
         id: inputs

@@ -71,11 +71,12 @@ uv run ruff check --select E9,F63,F7,F82,F811 .   # error-only lint, as in CI
 
 Source-data updates follow an issue → branch (`source/update-mlayer-data-<issue>-<slug>`) → update `source/json`
 and/or the SQL dump → run auditor → PR → merge → semver tag (`vMAJOR.MINOR.PATCH`; MAJOR when a collection/file is
-removed or reshaped) flow. The GitHub Actions workflow (`.github/workflows/mlayer-source-audit.yml`, uv) lints, runs
-tests and the auditor on changes to sources/tools, never fails on audit differences (only on missing report files),
-and uploads the text/JSON/Markdown reports. `.github/workflows/release.yml` runs on `v*` tags: pytest must pass, then
-it audits and creates the GitHub release (notes from both manifests + audit output; assets: data bundle tarball +
-sha256, audit reports, both manifests; tags with a `-suffix` become pre-releases).
+removed or reshaped) flow. Workflows (all uv): `ci.yml` on every PR/main push (jobs: lint incl. `uv lock --check`,
+pytest, release dry run that builds but does not publish); `mlayer-source-audit.yml` on PRs/main touching data or
+tools, never fails on audit differences (only on missing report files), uploads text/JSON/Markdown reports;
+`release.yml` on `v*` tags: pytest must pass, then audit, `build_release.py` (`tools/release_bundle.py`:
+reproducible `m-layer-data-<tag>.tar.gz` + sha256, notes from both manifests + audit output) and
+`gh release create` (tags with a `-suffix` become pre-releases).
 
 **Consumer contract.** measurand-flask-app pins a tag's GitHub source tarball in its `resources.lock.json` and its
 `scripts/fetch_resources.py` verifies pinned files plus every `collections.<name>.file`/`.sha256` entry of each listed

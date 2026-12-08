@@ -99,7 +99,7 @@ uv run python summarize_mlayer_sources.py \
 
 ### 6. Open the pull request
 
-The GitHub Actions workflow runs the auditor and uploads the report artifacts. The pull request should summarize:
+GitHub Actions runs `CI` (lint, tests, release dry run) and the source audit, which uploads the report artifacts. The pull request should summarize:
 
 - files changed;
 - source of the update;
@@ -119,7 +119,9 @@ git push origin vX.Y.Z
 ```
 
 Pushing a `v*` tag runs `.github/workflows/release.yml`: it re-runs the tests (manifests must match their files),
-runs the auditor, and creates the GitHub release with notes built from both manifests plus the audit output.
+runs the auditor, builds the artefacts with `build_release.py` and creates the GitHub release with notes built from
+both manifests plus the audit output. The same build runs unpublished on every PR (CI "Release dry run" job; the
+artefacts are uploaded to the workflow run).
 Attached assets: `m-layer-data-<tag>.tar.gz` (+ `.sha256`) containing `source/` and the audit reports, the audit
 summary and JSON report, and both manifests. A tag with a suffix (e.g. `v2.0.0-rc1`) is published as a
 pre-release, which is a safe way to try the workflow.
@@ -137,9 +139,11 @@ in its `resources.lock.json` so the dump manifest is verified too).
 ├── extract_mlayer_json.py        # CLI: API → source/json
 ├── summarize_mlayer_sources.py   # CLI: audit SQL dump vs JSON
 ├── write_sqldump_manifest.py     # CLI: source/sqldump/manifest.json
+├── build_release.py              # CLI: release notes + data bundle into dist/
 ├── tools/
 │   ├── mlayer_api_extractor.py
 │   ├── mlayer_source_auditor.py
+│   ├── release_bundle.py
 │   └── sqldump_manifest.py
 ├── tests/                        # manifest consistency, parser, comparisons
 ├── source/
@@ -149,7 +153,8 @@ in its `resources.lock.json` so the dump manifest is verified too).
 │       └── manifest.json
 ├── pyproject.toml / uv.lock
 └── .github/workflows/
-    ├── mlayer-source-audit.yml   # PRs / main: lint, tests, audit reports
+    ├── ci.yml                    # every PR / main: lint, tests, release dry run
+    ├── mlayer-source-audit.yml   # PRs / main touching data or tools: audit reports
     └── release.yml               # v* tags: verify, audit, publish release
 ```
 
@@ -282,6 +287,7 @@ optional samples). The filter removes rows where `aspect_id = AS1` or a scale id
 
 ```bash
 uv sync --frozen --all-groups
-uv run pytest -q                                   # manifest consistency, parser, comparisons
+uv run pytest -q                                   # manifests, parser, comparisons, release bundle
+uv run python build_release.py --tag v0.0.0-local  # release artefacts into dist/ (git-ignored)
 uv run ruff check --select E9,F63,F7,F82,F811 .    # the error-only lint CI runs
 ```
