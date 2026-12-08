@@ -52,7 +52,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path("./data/json"),
+        default=Path("./source/json"),
         help="Directory where JSON files will be written.",
     )
 

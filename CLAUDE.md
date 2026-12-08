@@ -6,38 +6,32 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Versioned M-Layer reference data (measurement systems, dimensions, aspects, units, scales, conversions, casts, …)
 plus standalone tools to refresh it from the M-Layer API (`https://api.mlayer.org`) and audit it against a
-PostgreSQL `pg_dump`. The tools must stay standalone: no Flask, SQLAlchemy, SQLite or M-Layer ORM dependency
-(`tools/mlayer_api_extractor.py` is also vendored into `miiflask`, hence its alternate import in the docstring).
-Only third-party dependency is `requests` (extractor); there is no requirements file, test suite or linter config.
+PostgreSQL `pg_dump`. The tools must stay standalone: no Flask, SQLAlchemy, SQLite or M-Layer ORM dependency.
+The only third-party runtime dependency is `requests` (extractor); the auditor is stdlib-only.
 
 ## Commands
 
-Run from the repo root; the entry points import `tools.*` as a package, so they must be run from here.
+uv-managed (`pyproject.toml`, `uv.lock`, Python 3.12+); not an installable package (`[tool.uv] package = false`).
+Run from the repo root: the root entry points import `tools.*`.
 
 ```bash
-# Refresh JSON from the API (writes collection files + manifest.json; default --output-dir is ./data/json, so pass it)
-python extract_mlayer_json.py --output-dir ./source/json --log-level INFO
-python extract_mlayer_json.py --output-dir ./source/json --dry-run
+uv sync --frozen --all-groups
+
+# Refresh JSON from the API (writes collection files + manifest.json into ./source/json)
+uv run python extract_mlayer_json.py --log-level INFO
+uv run python extract_mlayer_json.py --output-dir /tmp/mlayer --dry-run
 
 # Audit SQL dump vs JSON (same args CI uses); exit code 1 means warnings/differences, not a crash
-mkdir -p reports
-python summarize_mlayer_sources.py \
+uv run python summarize_mlayer_sources.py \
   --dump ./source/sqldump/m_layer.dmp \
   --json-dir ./source/json \
   --json-report ./reports/mlayer_source_audit.json \
   --filter-sql-conversion-cast --show-null-counts --show-distinct-counts --show-samples
+
+uv run ruff check --select E9,F63,F7,F82,F811 .   # error-only lint, as in CI
 ```
 
-`MLAYER_API_TOKEN` is used as a bearer token if `--token` is omitted.
-
-### README vs. actual layout
-
-The README is partly stale; trust the tree:
-- Entry points `extract_mlayer_json.py` and `summarize_mlayer_sources.py` are at the **root**, not in `tools/`.
-- The SQL dump lives at `source/sqldump/m_layer.dmp` (README says `source/sqldata/m_layer_current.dmp`). The CI
-  workflow's default (`DEFAULT_SQL_DUMP_PATH`) matches the real path; its `workflow_dispatch` default does not.
-- `source/json` also contains `scaletypes.json`, `references.json` and `aspectscales.json`; `prefixes` is currently
-  commented out of the extractor's collection list.
+`MLAYER_API_TOKEN` is used as a bearer token if `--token` is omitted. `reports/` is git-ignored.
 
 ## Architecture
 
@@ -61,10 +55,15 @@ The README is partly stale; trust the tree:
 
 ## Workflow
 
-Source-data updates follow an issue → branch (`source/update-mlayer-data-<issue>`) → update `source/json` or the SQL
-dump → run auditor → PR → merge → date tag `vYYYY.MM.DD` flow. The GitHub Actions workflow
-(`.github/workflows/mlayer-source-audit.yml`, Python 3.12) runs the auditor on changes to `source/**`/`tools/**`,
-never fails on audit differences (only on missing report files), and uploads the text/JSON/Markdown reports; the
-Markdown summary goes into release notes.
+Source-data updates follow an issue → branch (`source/update-mlayer-data-<issue>-<slug>`) → update `source/json`
+and/or the SQL dump → run auditor → PR → merge → semver tag (`vMAJOR.MINOR.PATCH`; MAJOR when a collection/file is
+removed or reshaped) flow. The GitHub Actions workflow (`.github/workflows/mlayer-source-audit.yml`, uv) lints, runs
+the auditor on changes to sources/tools, never fails on audit differences (only on missing report files), and uploads
+the text/JSON/Markdown reports; the Markdown summary goes into release notes.
+
+**Consumer contract.** measurand-flask-app pins a tag's GitHub source tarball in its `resources.lock.json` and its
+`scripts/fetch_resources.py` verifies pinned files plus every `collections.<name>.file`/`.sha256` entry of each listed
+manifest. Keep `source/json/`, `source/sqldump/m_layer.dmp` and the manifest shape stable; a manifest that does not
+match its files breaks the consumer's re-pin.
 
 New Python files carry the header used in existing files (copyright line plus the NRC AI Zone assistance disclosure).

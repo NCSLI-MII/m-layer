@@ -937,26 +937,6 @@ class MlayerSourceAuditor:
             name_prefix="keys",
         )
 
-    def compare_conversion_cast_keys(self) -> KeyComparison:
-        sql_keys = {
-            self.sql_conversion_cast_key(row)
-            for row in self.sql_tables.get("conversion_cast", [])
-        }
-
-        json_keys = set()
-
-        for row in self.json_collections.get("conversions", []):
-            json_keys.add(self.json_conversion_key(row))
-
-        for row in self.json_collections.get("casts", []):
-            json_keys.add(self.json_cast_key(row))
-
-        return self.compare_key_sets(
-            name="keys:conversion_cast~conversions+casts",
-            sql_keys=sql_keys,
-            json_keys=json_keys,
-        )
-
     def compare_key_sets(
         self,
         *,

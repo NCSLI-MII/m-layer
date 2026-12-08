@@ -72,6 +72,7 @@ from typing import Any
 
 from tools.mlayer_source_auditor import MlayerSourceAuditor
 from tools.mlayer_source_auditor import ReportPrinter
+from tools.mlayer_source_auditor import SourceAuditReport
 
 LOG = logging.getLogger("mlayer_source_audit")
 
