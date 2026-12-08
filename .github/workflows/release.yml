@@ -43,8 +43,9 @@ jobs:
         id: audit
         shell: bash
         run: |
-          set -o pipefail
+          # The auditor exits 1 on expected differences; record the code instead of failing (steps run with bash -e).
           mkdir -p "$REPORT_DIR"
+          code=0
           uv run python summarize_mlayer_sources.py \
             --dump "$SQL_DUMP_PATH" \
             --json-dir "$JSON_DIR" \
@@ -52,9 +53,9 @@ jobs:
             --filter-sql-conversion-cast \
             --show-null-counts \
             --show-distinct-counts \
-            2>&1 | tee "$TEXT_REPORT_PATH"
-          echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
-          exit 0
+            > "$TEXT_REPORT_PATH" 2>&1 || code=$?
+          cat "$TEXT_REPORT_PATH"
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
 
       - name: Build release artefacts
         env:
