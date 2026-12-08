@@ -1,125 +1,68 @@
 [
   {
     "id": "AS10",
-    "name": "plane angle",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ANGP"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS100",
-    "name": "period",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.P04493"
-    ],
+    "name": "angle",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS101",
-    "name": "thermodynamic temperature",
-    "sources": [
-      "https://si-digital-framework.org/quantities/TEMT"
-    ],
+    "name": "temperature",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS102",
-    "name": "thermodynamic temperature difference",
+    "name": "temperature difference",
     "sources": [],
     "symbol": null
   },
   {
     "id": "AS103",
-    "name": "energy flux density",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.E02106"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS104",
-    "name": "ITS90",
+    "name": "ratio power to area",
     "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS105",
-    "name": "ITS90 difference",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS106",
-    "name": "mass concentration",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MACO"
-    ],
-    "symbol": "\\gamma"
   },
   {
     "id": "AS107",
     "name": "dynamic viscosity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/DYVI"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS108",
     "name": "thermal conductivity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/TCON"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS109",
     "name": "luminance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-050",
-      "The CIE system of physical photometry (ISO/CIE 23539:2023)"
-    ],
-    "symbol": "L_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS11",
     "name": "solid angle",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ANGS"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS110",
     "name": "relative humidity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/RHUM"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
-    "id": "AS111",
-    "name": "radiant exitance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/EXIT"
-    ],
-    "symbol": "M_\\mathrm{e}"
-  },
-  {
     "id": "AS112",
-    "name": "radiant fluence",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-074"
-    ],
-    "symbol": "H_{\\mathrm{e},\\mathrm{o}}"
+    "name": "ratio radiant energy to area",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS113",
     "name": "fluence rate",
-    "sources": [
-      "https://si-digital-framework.org/quantities/FLUR"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
@@ -131,337 +74,205 @@
   {
     "id": "AS115",
     "name": "kerma rate",
-    "sources": [
-      "https://si-digital-framework.org/quantities/KRMR"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS116",
     "name": "magnetic polarization",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MGPO"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS117",
     "name": "magnetic susceptibility",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MGSU"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS118",
     "name": "emittance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/OPEM"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS119",
-    "name": "PLTS-2000 temperature",
-    "sources": [
-      "https://si-digital-framework.org/quantities/PLTS"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS12",
     "name": "frequency",
-    "sources": [
-      "https://si-digital-framework.org/quantities/FREQ"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS120",
     "name": "quality factor",
-    "sources": [
-      "https://si-digital-framework.org/quantities/QFAC"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS121",
     "name": "refractive index",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-24-109"
-    ],
-    "symbol": "n"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS122",
     "name": "relative permittivity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/RELP"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS123",
     "name": "relative permeability",
-    "sources": [
-      "https://si-digital-framework.org/quantities/REPE"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS124",
-    "name": "thermal expansion coefficient linear",
-    "sources": [
-      "https://si-digital-framework.org/quantities/TEXL"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS125",
-    "name": "loss attenuation",
-    "sources": [
-      "https://si-digital-framework.org/quantities/LOSS"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS126",
-    "name": "sound intensity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SOIN"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS127",
     "name": "second moment of area",
-    "sources": [
-      "NIST SP-811"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS128",
-    "name": "heat density",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS129",
-    "name": "fuel consumption",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "name": "ratio volume to length",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS13",
     "name": "force",
-    "sources": [
-      "https://si-digital-framework.org/quantities/FORC"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS130",
     "name": "heat flow rate",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS131",
     "name": "thermal insulance",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS132",
     "name": "thermal resistivity",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS133",
-    "name": "linear density",
-    "sources": [
-      "NIST SP-811"
-    ],
+    "name": "ratio mass to length",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS134",
     "name": "mass flow rate",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.M03720"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS135",
     "name": "mass ratio",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.15337",
-      "https://doi.org/10.1351/goldbook.M03722"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS136",
     "name": "volume ratio",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.M03722"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS137",
     "name": "amount of substance ratio",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.A00299",
-      "https://doi.org/10.1351/goldbook.15341"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS138",
     "name": "volume concentration",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.C01222"
-    ],
-    "symbol": "\\sigma"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS139",
     "name": "molality",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.M03970"
-    ],
-    "symbol": "b"
-  },
-  {
-    "id": "AS14",
-    "name": "pressure",
-    "sources": [
-      "https://si-digital-framework.org/quantities/PRES"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
-    "id": "AS140",
-    "name": "Heat - available energy ",
-    "sources": [
-      "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9#HEAT"
-    ],
+    "id": "AS14",
+    "name": "ratio force to area",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS141",
     "name": "luminous energy",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-037"
-    ],
-    "symbol": "Q_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS142",
     "name": "volume content",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.V06641"
-    ],
-    "symbol": "\\kappa"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS143",
     "name": "substance content",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.S06073"
-    ],
-    "symbol": "n"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS144",
     "name": "relative mass density",
-    "sources": [
-      "ISO 80000-4"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS145",
     "name": "angular momentum",
-    "sources": [
-      "ISO 80000-4"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS146",
     "name": "strain",
-    "sources": [
-      "ISO 80000-4"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS147",
     "name": "efficiency",
-    "sources": [
-      "ISO 80000-4"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS148",
     "name": "thermal resistance",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.T06308"
-    ],
-    "symbol": "R"
-  },
-  {
-    "id": "AS149",
-    "name": "thermal conductance",
-    "sources": [
-      "ISO 80000-5"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS15",
-    "name": "stress",
-    "sources": [
-      "https://si-digital-framework.org/quantities/STRE"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS150",
-    "name": "logarithmic root-power ratio",
-    "sources": [
-      "ISO 80000-1"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS151",
-    "name": "pressure ratio ",
     "sources": [],
     "symbol": null
   },
   {
-    "id": "AS152",
-    "name": "dew point",
-    "sources": [
-      "ISO 80000-5"
-    ],
+    "id": "AS149",
+    "name": "ratio heat flow rate to temperature difference",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS150",
+    "name": "logarithmic root-power-quantity ratio",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS151",
+    "name": "pressure ratio",
+    "sources": [],
     "symbol": null
   },
   {
@@ -471,49 +282,21 @@
     "symbol": null
   },
   {
-    "id": "AS155",
-    "name": "hydrogen-ion activity in aqueous solution",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.P04524"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS156",
-    "name": "level pressure",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS157",
-    "name": "radiant flux density",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.08280"
-    ],
-    "symbol": null
-  },
-  {
     "id": "AS158",
     "name": "electric dipole moment",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.E01929"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS159",
     "name": "fluidity",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.F02450"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS16",
     "name": "energy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ENGY"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
@@ -530,37 +313,13 @@
   },
   {
     "id": "AS162",
-    "name": "surface heat energy density",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS163",
-    "name": "kinematic diffusivity",
+    "name": "ratio heat energy to area",
     "sources": [],
     "symbol": null
   },
   {
     "id": "AS164",
     "name": "moment of force per length",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS165",
-    "name": "resistivity",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS166",
-    "name": "thermal impedance",
-    "sources": [],
-    "symbol": null
-  },
-  {
-    "id": "AS167",
-    "name": "power density",
     "sources": [],
     "symbol": null
   },
@@ -577,14 +336,6 @@
     "symbol": null
   },
   {
-    "id": "AS17",
-    "name": "work",
-    "sources": [
-      "https://si-digital-framework.org/quantities/WORK"
-    ],
-    "symbol": null
-  },
-  {
     "id": "AS170",
     "name": "linear mass flow rate",
     "sources": [],
@@ -598,7 +349,7 @@
   },
   {
     "id": "AS172",
-    "name": "linear force density",
+    "name": "ratio force to length",
     "sources": [],
     "symbol": null
   },
@@ -610,7 +361,7 @@
   },
   {
     "id": "AS174",
-    "name": "surface energy density",
+    "name": "ratio energy to area",
     "sources": [],
     "symbol": null
   },
@@ -621,703 +372,345 @@
     "symbol": null
   },
   {
-    "id": "AS176",
-    "name": "electromotive force",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.E01974"
-    ],
+    "id": "AS177",
+    "name": "activity",
+    "sources": [],
     "symbol": null
   },
   {
-    "id": "AS177",
-    "name": "activity",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.A00115"
-    ],
-    "symbol": "a"
-  },
-  {
     "id": "AS178",
-    "name": "number concentration",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.N04260"
-    ],
-    "symbol": "C"
+    "name": "number density",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS179",
     "name": "luminance dose",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-068"
-    ],
-    "symbol": "L_\\mathrm{V,t}"
-  },
-  {
-    "id": "AS18",
-    "name": "amount of heat",
-    "sources": [
-      "https://si-digital-framework.org/quantities/HEQT"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS180",
     "name": "luminous energy density",
     "sources": [],
-    "symbol": "\\omega_\\mathrm{V}"
+    "symbol": null
   },
   {
     "id": "AS181",
     "name": "radiant energy density",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.R05040"
-    ],
+    "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS182",
-    "name": "spectral flux",
-    "sources": [],
-    "symbol": "\\Phi_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS183",
-    "name": "spectral intensity",
-    "sources": [],
-    "symbol": "I_{\\mathrm{e},\\Omega,\\nu}"
-  },
-  {
-    "id": "AS184",
-    "name": "spectral radiance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-052"
-    ],
-    "symbol": "L_{\\mathrm{e},\\Omega,\\nu}"
-  },
-  {
-    "id": "AS185",
-    "name": "spectral irradiance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-054"
-    ],
-    "symbol": "E_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS186",
-    "name": "radiant exposure",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-071"
-    ],
-    "symbol": "H_\\mathrm{e}"
-  },
-  {
-    "id": "AS187",
-    "name": "spectral exitance",
-    "sources": [],
-    "symbol": "M_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS188",
-    "name": "spectral exposure",
-    "sources": [],
-    "symbol": "H_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS189",
-    "name": "radiosity",
-    "sources": [],
-    "symbol": "J_\\mathrm{e}"
   },
   {
     "id": "AS19",
     "name": "power",
-    "sources": [
-      "https://si-digital-framework.org/quantities/POWR"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS190",
-    "name": "spectral radiosity",
     "sources": [],
-    "symbol": "J_{\\mathrm{e},\\nu}"
+    "symbol": null
   },
   {
     "id": "AS191",
     "name": "luminous intensity per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-045"
-    ],
-    "symbol": "I_{\\mathrm{V},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS192",
     "name": "luminance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-050"
-    ],
-    "symbol": "L_{\\mathrm{V},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS193",
     "name": "illuminance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-060"
-    ],
-    "symbol": "E_{\\mathrm{V},\\nu}"
-  },
-  {
-    "id": "AS194",
-    "name": "spectral luminous efficacy",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-091"
-    ],
-    "symbol": "K(\\lambda)"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS195",
-    "name": "luminous_exposure per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-072"
-    ],
-    "symbol": "H_{\\mathrm{V},\\nu}"
+    "name": "luminous exposure per unit frequency",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS196",
     "name": "luminous energy per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-037"
-    ],
-    "symbol": "Q_{\\mathrm{V},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS197",
     "name": "luminance dose per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-068"
-    ],
-    "symbol": "L_{\\mathrm{V,t},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS198",
     "name": "luminous exitance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-081"
-    ],
-    "symbol": "M_{\\mathrm{V},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS199",
     "name": "luminous intensity per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-045"
-    ],
-    "symbol": "I_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS2",
     "name": "mass",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MASS"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS20",
     "name": "radiant flux",
-    "sources": [
-      "https://si-digital-framework.org/quantities/RAFL"
-    ],
-    "symbol": "P_\\mathrm{e}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS200",
     "name": "luminous intensity per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-045"
-    ],
-    "symbol": "I_{\\mathrm{V},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS201",
     "name": "luminance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-050"
-    ],
-    "symbol": "L_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS202",
     "name": "luminance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-050"
-    ],
-    "symbol": "L_{\\mathrm{V},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS203",
     "name": "luminous flux per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-039"
-    ],
-    "symbol": "\\Phi_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS204",
     "name": "luminous flux per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-039"
-    ],
-    "symbol": "\\Phi_{\\mathrm{V},\\sigma}"
-  },
-  {
-    "id": "AS205",
-    "name": "spectral luminous efficiancy",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-035"
-    ],
-    "symbol": "V"
-  },
-  {
-    "id": "AS206",
-    "name": "radiant energy",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-041"
-    ],
-    "symbol": "Q_\\mathrm{e}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS207",
     "name": "radiant flux per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-038"
-    ],
-    "symbol": "P_{\\mathrm{e},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS208",
     "name": "radiant flux per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-038"
-    ],
-    "symbol": "P_{\\mathrm{e},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS209",
     "name": "illuminance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-060"
-    ],
-    "symbol": "E_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS21",
     "name": "electric charge",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELCH"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS210",
     "name": "illuminance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-060"
-    ],
-    "symbol": "E_{\\mathrm{V},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS211",
-    "name": "luminous_exposure per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-072"
-    ],
-    "symbol": "H_{\\mathrm{V},\\lambda}"
+    "name": "luminous exposure per unit wavelength",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS212",
-    "name": "luminous_exposure per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-072"
-    ],
-    "symbol": "H_{\\mathrm{V},\\sigma}"
+    "name": "luminous exposure per unit wavenumber",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS213",
     "name": "luminous energy per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-037"
-    ],
-    "symbol": "Q_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS214",
     "name": "luminous energy per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-037"
-    ],
-    "symbol": "Q_{\\mathrm{V},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS215",
     "name": "luminance dose per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-068"
-    ],
-    "symbol": "L_{\\mathrm{V,t},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS216",
     "name": "luminance dose per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-068"
-    ],
-    "symbol": "L_{\\mathrm{V,t},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS217",
     "name": "luminous exitance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-081"
-    ],
-    "symbol": "M_{\\mathrm{V},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS218",
     "name": "luminous exitance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-081"
-    ],
-    "symbol": "M_{\\mathrm{V},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS219",
     "name": "radiant flux per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-038"
-    ],
-    "symbol": "P_{\\mathrm{e},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS22",
-    "name": "electric potential",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELPD"
-    ],
+    "name": "voltage",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS220",
     "name": "radiant intensity per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-044"
-    ],
-    "symbol": "I_{\\mathrm{e},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS221",
     "name": "radiant intensity per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-044"
-    ],
-    "symbol": "I_{\\mathrm{e},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS222",
     "name": "radiant intensity per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-044"
-    ],
-    "symbol": "I_{\\mathrm{e},\\sigma}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS223",
-    "name": "radiant exitance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-080"
-    ],
-    "symbol": "M_{\\mathrm{e},\\nu}"
+    "name": "distribution ratio power to area by frequency",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS224",
-    "name": "radiant exitance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-080"
-    ],
-    "symbol": "M_{\\mathrm{e},\\lambda}"
+    "name": "distribution ratio power to area by wavelength",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS225",
-    "name": "radiant exitance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-080"
-    ],
-    "symbol": "M_{\\mathrm{e},\\sigma}"
+    "name": "distribution ratio power to area by wavenumber",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS226",
     "name": "radiant energy per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-041"
-    ],
-    "symbol": "Q_{\\mathrm{e},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS227",
     "name": "radiant energy per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-041"
-    ],
-    "symbol": "Q_{\\mathrm{e},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS228",
     "name": "radiant energy per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-041"
-    ],
-    "symbol": "Q_{\\mathrm{e},\\sigma}"
-  },
-  {
-    "id": "AS229",
-    "name": "radiant flux density per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.08280"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS23",
     "name": "capacitance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELCA"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS230",
-    "name": "radiant flux density per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.08280"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS231",
-    "name": "radiant flux density per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.08280"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS232",
     "name": "radiant energy density per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.R05040"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS233",
     "name": "radiant energy density per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.R05040"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS234",
     "name": "radiant energy density per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://doi.org/10.1351/goldbook.R05040"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS235",
     "name": "radiance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-049"
-    ],
-    "symbol": "L_{\\mathrm{e},\\nu}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS236",
     "name": "radiance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-049"
-    ],
-    "symbol": "L_{\\mathrm{e},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS237",
     "name": "radiance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-049"
-    ],
-    "symbol": "L_{\\mathrm{e},\\sigma}"
-  },
-  {
-    "id": "AS238",
-    "name": "radiant exposure per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-071"
-    ],
-    "symbol": "H_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS239",
-    "name": "radiant exposure per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-071"
-    ],
-    "symbol": "H_{\\mathrm{e},\\lambda}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS24",
     "name": "electric resistance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELRE"
-    ],
+    "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS240",
-    "name": "radiant exposure per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-071"
-    ],
-    "symbol": "H_{\\mathrm{e},\\sigma}"
-  },
-  {
-    "id": "AS241",
-    "name": "irradiance per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-053"
-    ],
-    "symbol": "E_{\\mathrm{e},\\nu}"
-  },
-  {
-    "id": "AS242",
-    "name": "irradiance per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-053"
-    ],
-    "symbol": "E_{\\mathrm{e},\\lambda}"
-  },
-  {
-    "id": "AS243",
-    "name": "irradiance per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-053"
-    ],
-    "symbol": "E_{\\mathrm{e},\\sigma}"
-  },
-  {
-    "id": "AS244",
-    "name": "reactive power",
-    "sources": [
-      "SI Brochure"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS245",
-    "name": "absorptance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-24-082"
-    ],
-    "symbol": "\\alpha"
-  },
-  {
-    "id": "AS246",
-    "name": "revolution",
-    "sources": [
-      "ISO 80000-3:2006 3-14"
-    ],
-    "symbol": "r"
   },
   {
     "id": "AS247",
-    "name": "radiant fluence per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-074"
-    ],
-    "symbol": "H_{\\mathrm{e},\\mathrm{o}}"
+    "name": "ratio radiant energy to area per unit frequency",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS248",
-    "name": "radiant fluence per unit wavelength",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-074"
-    ],
-    "symbol": "H_{\\mathrm{e},\\mathrm{o}}"
+    "name": "ratio radiant energy to area per unit wavelength",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS249",
-    "name": "radiant fluence per unit wavenumber",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-074"
-    ],
-    "symbol": "H_{\\mathrm{e},\\mathrm{o}}"
+    "name": "ratio radiant energy to area per unit wavenumber",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS25",
     "name": "electric conductance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELCO"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
@@ -1328,446 +721,338 @@
   },
   {
     "id": "AS251",
-    "name": "logarithmic power ratio",
-    "sources": [
-      "ISO 80000-1"
-    ],
+    "name": "logarithmic power-quantity ratio",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS252",
     "name": "logarithmic ratio",
-    "sources": [
-      "ISO 80000-1"
-    ],
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS253",
+    "name": "logarithmic ratio of power-quantity distributions by frequency",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS254",
+    "name": "ratio of logarithmic ratio to length",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS255",
+    "name": "ratio of logarithmic power-quantity ratio to length",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS256",
+    "name": "ratio of logarithmic root-power-quantity ratio to length",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS257",
+    "name": "logarithmic root-power-quantity ratio of field strength",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS258",
+    "name": "voltage ratio",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS259",
+    "name": "length ratio",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS26",
     "name": "magnetic flux",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MGFL"
-    ],
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS260",
+    "name": "volume to energy ratio",
+    "sources": [],
+    "symbol": null
+  },
+  {
+    "id": "AS261",
+    "name": "magnetic pole strength",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS27",
-    "name": "magnetic flux density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MGFD"
-    ],
+    "name": "magnetic induction",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS28",
     "name": "inductance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELIN"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS29",
     "name": "luminous flux",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-039",
-      "The CIE system of physical photometry (ISO/CIE 23539:2023)"
-    ],
-    "symbol": "\\Phi_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS3",
     "name": "length",
-    "sources": [
-      "https://si-digital-framework.org/quantities/LENG"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS30",
     "name": "illuminance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-060"
-    ],
-    "symbol": "E_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS31",
-    "name": "activity  (of radionuclide)",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ARRN"
-    ],
+    "name": "activity of a radionuclide",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS32",
     "name": "kerma",
-    "sources": [
-      "https://si-digital-framework.org/quantities/KRMA"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS33",
     "name": "absorbed dose",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ABDO"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS34",
     "name": "dose equivalent",
-    "sources": [
-      "https://si-digital-framework.org/quantities/DOEQ"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS35",
     "name": "catalytic activity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/CATA"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS36",
     "name": "area",
-    "sources": [
-      "https://si-digital-framework.org/quantities/AREA"
-    ],
-    "symbol": "A"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS37",
     "name": "volume",
-    "sources": [
-      "https://si-digital-framework.org/quantities/VOLU"
-    ],
-    "symbol": "V"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS38",
-    "name": "speed",
-    "sources": [
-      "https://si-digital-framework.org/quantities/VELO"
-    ],
-    "symbol": "v"
+    "name": "velocity",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS39",
     "name": "acceleration",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ACCE"
-    ],
-    "symbol": "a"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS4",
     "name": "time",
-    "sources": [
-      "https://si-digital-framework.org/quantities/TIME"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
-    "id": "AS40",
-    "name": "wavenumber",
-    "sources": [
-      "https://si-digital-framework.org/quantities/WANU"
-    ],
-    "symbol": "\\sigma"
-  },
-  {
     "id": "AS41",
-    "name": "volumetric mass density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/DENS"
-    ],
-    "symbol": "\\rho"
+    "name": "mass density",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS42",
-    "name": "surface mass density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SUDE"
-    ],
+    "name": "ratio mass to area",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS43",
-    "name": "specific volume",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SPVO"
-    ],
-    "symbol": "v"
+    "name": "ratio volume to mass",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS44",
-    "name": "current density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/CUDE"
-    ],
-    "symbol": "j"
-  },
-  {
-    "id": "AS45",
-    "name": "magenetic field strength",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MAFD"
-    ],
+    "name": "ratio electric current to area",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS46",
     "name": "amount of substance concentration",
-    "sources": [
-      "https://si-digital-framework.org/quantities/AMSC"
-    ],
-    "symbol": "c"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS47",
     "name": "luminous efficacy",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-089",
-      "https://cie.co.at/eilvterm/17-21-090",
-      "The CIE system of physical photometry (ISO/CIE 23539:2023)"
-    ],
-    "symbol": "\\nu_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS48",
-    "name": "luminous_exposure",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-072"
-    ],
-    "symbol": "H_\\mathrm{V}"
+    "name": "luminous exposure",
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS49",
-    "name": "acoustic impedance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ACIM"
-    ],
+    "name": "mechanical impedance",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS5",
     "name": "electric current",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELCU"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS50",
     "name": "moment of force",
-    "sources": [
-      "https://si-digital-framework.org/quantities/TORQ"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS51",
-    "name": "surface tension",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SUTE"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS52",
     "name": "angular velocity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/VELA"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS53",
     "name": "angular frequency",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ANGF"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS54",
     "name": "angular acceleration",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ACCA"
-    ],
+    "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS55",
-    "name": "heat flux density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/HEFD"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS56",
-    "name": "irradiance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/IRRA"
-    ],
-    "symbol": "E_\\mathrm{e}"
   },
   {
     "id": "AS57",
     "name": "action",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ACTI"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS58",
     "name": "entropy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ENTR"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS59",
-    "name": "specific heat capacity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SHEC"
-    ],
+    "name": "ratio heat capacity to mass",
+    "sources": [],
     "symbol": null
   },
   {
-    "id": "AS6",
-    "name": "luminous flux per unit frequency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-029",
-      "https://cie.co.at/eilvterm/17-21-039"
-    ],
-    "symbol": "\\Phi_{\\mathrm{V},\\nu}"
-  },
-  {
     "id": "AS60",
-    "name": "specific entropy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SENT"
-    ],
+    "name": "ratio entropy to mass",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS61",
-    "name": "specific energy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SENG"
-    ],
+    "name": "ratio energy to mass",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS62",
     "name": "anisotropy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ANIS"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS63",
     "name": "energy density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ENGD"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS64",
     "name": "electric field strength",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELFS"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS65",
     "name": "electric charge density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELCD"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS66",
-    "name": "surface charge density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/SUCD"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS67",
-    "name": "electric flux density",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELFD"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS68",
-    "name": "electric displacement",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ELDS"
-    ],
+    "name": "ratio electric charge to area",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS69",
     "name": "permittivity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/PRMI"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS7",
     "name": "amount of substance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/AMSU"
-    ],
-    "symbol": "n"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS70",
     "name": "permeability",
-    "sources": [
-      "https://si-digital-framework.org/quantities/PRME"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS71",
-    "name": "molar energy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MOEG"
-    ],
+    "name": "ratio energy to amount of substance",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS72",
-    "name": "molar entropy",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MOEN"
-    ],
+    "name": "ratio entropy to amount of substance",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS73",
-    "name": "molar heat capacity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MOHC"
-    ],
+    "name": "ratio heat capacity to amount of substance",
+    "sources": [],
     "symbol": null
   },
   {
@@ -1779,131 +1064,86 @@
   {
     "id": "AS75",
     "name": "absorbed dose rate",
-    "sources": [
-      "https://si-digital-framework.org/quantities/ABDR"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS76",
     "name": "radiant intensity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/RAIN"
-    ],
-    "symbol": "I_\\mathrm{e}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS77",
     "name": "radiance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/RADI"
-    ],
-    "symbol": "L_\\mathrm{e}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS78",
-    "name": "catalytic activity concentration",
-    "sources": [
-      "https://si-digital-framework.org/quantities/CTAC"
-    ],
+    "name": "ratio catalytic activity to mass",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS79",
-    "name": "volumetric flow rate",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "name": "volume flow rate",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS8",
     "name": "luminous intensity",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-045",
-      "The CIE system of physical photometry (ISO/CIE 23539:2023)"
-    ],
-    "symbol": "I_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS80",
     "name": "fuel efficiency",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS81",
     "name": "moment of mass",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS82",
     "name": "momentum",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS83",
     "name": "moment of inertia",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.M04006"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS84",
     "name": "kinematic viscosity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/KIVI"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS85",
-    "name": "linear expansion coefficient",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "name": "ratio length ratio to temperature difference",
+    "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS86",
-    "name": "luminous efficiency",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-094"
-    ],
-    "symbol": "V"
   },
   {
     "id": "AS87",
     "name": "heat capacity",
-    "sources": [
-      "https://si-digital-framework.org/quantities/HECA"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS88",
-    "name": "specific internal energy",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS89",
     "name": "magnetic field strength",
-    "sources": [
-      "https://si-digital-framework.org/quantities/MAFD"
-    ],
-    "symbol": "H"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS9",
@@ -1913,80 +1153,32 @@
   },
   {
     "id": "AS90",
-    "name": "resistivity",
-    "sources": [
-      "NIST Special Publication 1038"
-    ],
+    "name": "electric resistivity",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS91",
-    "name": "conductivity",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.C01245"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS92",
-    "name": "wavelength",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.W06659"
-    ],
+    "name": "electric conductivity",
+    "sources": [],
     "symbol": null
   },
   {
     "id": "AS93",
     "name": "luminous exitance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-21-081"
-    ],
-    "symbol": "M_\\mathrm{V}"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS94",
     "name": "emissivity",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-24-009"
-    ],
-    "symbol": "\\epsilon"
+    "sources": [],
+    "symbol": null
   },
   {
     "id": "AS95",
     "name": "photon energy",
     "sources": [],
     "symbol": null
-  },
-  {
-    "id": "AS96",
-    "name": "transmittance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-24-065"
-    ],
-    "symbol": "T"
-  },
-  {
-    "id": "AS97",
-    "name": "absorbance",
-    "sources": [
-      "https://si-digital-framework.org/quantities/OPAB"
-    ],
-    "symbol": null
-  },
-  {
-    "id": "AS98",
-    "name": "optical density",
-    "sources": [
-      "https://doi.org/10.1351/goldbook.A00028"
-    ],
-    "symbol": "A"
-  },
-  {
-    "id": "AS99",
-    "name": "reflectance",
-    "sources": [
-      "https://cie.co.at/eilvterm/17-24-064"
-    ],
-    "symbol": "\\rho"
   }
 ]

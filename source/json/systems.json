@@ -1,6 +1,6 @@
 [
   {
-    "basis": "(AS3,SC2), (AS2,SC1), (AS4,SC3), (AS5,SC4), (AS6,SC5), (AS7,SC6), (AS8, SC7)",
+    "basis": "(AS3,SC2), (AS2,SC1), (AS4,SC3), (AS5,SC4), (AS101,SC5), (AS7,SC7), (AS8,SC6)",
     "id": "SY1",
     "n": 7,
     "sources": [

@@ -282,55 +282,55 @@
     "systematic_scale_id": "SC1257"
   },
   {
-    "exponents": "[0,0,1,0,0,1,0]",
+    "exponents": "[0,0,1,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI141",
     "systematic_scale_id": "SC1285"
   },
   {
-    "exponents": "[-2,-1,3,0,0,1,0]",
+    "exponents": "[-2,-1,3,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI142",
     "systematic_scale_id": "SC1299"
   },
   {
-    "exponents": "[-3,0,1,0,0,1,0]",
+    "exponents": "[-3,0,1,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI143",
     "systematic_scale_id": "SC1718"
   },
   {
-    "exponents": "[-1,0,0,0,0,1,0]",
+    "exponents": "[-1,0,0,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI144",
     "systematic_scale_id": "SC1679"
   },
   {
-    "exponents": "[1,0,0,0,0,1,0]",
+    "exponents": "[1,0,0,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI145",
     "systematic_scale_id": "SC1677"
   },
   {
-    "exponents": "[-3,0,0,0,0,1,0]",
+    "exponents": "[-3,0,0,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI146",
     "systematic_scale_id": "SC1711"
   },
   {
-    "exponents": "[-2,0,2,0,0,1,0]",
+    "exponents": "[-2,0,2,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI147",
     "systematic_scale_id": "SC1438"
   },
   {
-    "exponents": "[-1,0,1,0,0,1,0]",
+    "exponents": "[-1,0,1,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI148",
     "systematic_scale_id": "SC1672"
   },
   {
-    "exponents": "[0,0,2,0,0,1,0]",
+    "exponents": "[0,0,2,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI149",
     "systematic_scale_id": "SC1450"
@@ -342,25 +342,25 @@
     "systematic_scale_id": "SC50"
   },
   {
-    "exponents": "[1,0,1,0,0,1,0]",
+    "exponents": "[1,0,1,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI150",
     "systematic_scale_id": "SC1701"
   },
   {
-    "exponents": "[-3,-1,3,0,0,1,0]",
+    "exponents": "[-3,-1,3,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI151",
     "systematic_scale_id": "SC1463"
   },
   {
-    "exponents": "[-2,-1,4,0,0,1,0]",
+    "exponents": "[-2,-1,4,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI152",
     "systematic_scale_id": "SC1475"
   },
   {
-    "exponents": "[-1,-1,3,0,0,1,0]",
+    "exponents": "[-1,-1,3,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI153",
     "systematic_scale_id": "SC1499"
@@ -408,6 +408,24 @@
     "systematic_scale_id": "SC51"
   },
   {
+    "exponents": "[1,-1,1]",
+    "formal_system_id": "SY6",
+    "id": "DI160",
+    "systematic_scale_id": "SC1807"
+  },
+  {
+    "exponents": "[1,-1,1]",
+    "formal_system_id": "SY7",
+    "id": "DI161",
+    "systematic_scale_id": "SC1806"
+  },
+  {
+    "exponents": "[1,-1,1]",
+    "formal_system_id": "SY8",
+    "id": "DI162",
+    "systematic_scale_id": "SC1805"
+  },
+  {
     "exponents": "[2,1,-3,-2,0,0,0]",
     "formal_system_id": "SY1",
     "id": "DI17",
@@ -444,7 +462,7 @@
     "systematic_scale_id": "SC56"
   },
   {
-    "exponents": "[-2,0,0,0,0,1,0]",
+    "exponents": "[-2,0,0,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI22",
     "systematic_scale_id": "SC57"
@@ -456,7 +474,7 @@
     "systematic_scale_id": "SC58"
   },
   {
-    "exponents": "[0,0,-1,0,0,0,1]",
+    "exponents": "[0,0,-1,0,0,1,0]",
     "formal_system_id": "SY1",
     "id": "DI24",
     "systematic_scale_id": "SC59"
@@ -690,7 +708,7 @@
     "systematic_scale_id": "SC1341"
   },
   {
-    "exponents": "[0,0,0,0,0,1,0]",
+    "exponents": "[0,0,0,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI6",
     "systematic_scale_id": "SC6"
@@ -756,13 +774,13 @@
     "systematic_scale_id": "SC1209"
   },
   {
-    "exponents": "[0,0,0,0,0,0,1]",
+    "exponents": "[0,0,0,0,0,1,0]",
     "formal_system_id": "SY1",
     "id": "DI7",
     "systematic_scale_id": "SC7"
   },
   {
-    "exponents": "[2,1,-2,0,0,0,-1]",
+    "exponents": "[2,1,-2,0,0,-1,0]",
     "formal_system_id": "SY1",
     "id": "DI70",
     "systematic_scale_id": "SC1210"
@@ -774,13 +792,13 @@
     "systematic_scale_id": "SC1211"
   },
   {
-    "exponents": "[-1,0,-1,0,0,0,1]",
+    "exponents": "[-1,0,-1,0,0,1,0]",
     "formal_system_id": "SY1",
     "id": "DI72",
     "systematic_scale_id": "SC1212"
   },
   {
-    "exponents": "[-2,0,1,0,0,1,0]",
+    "exponents": "[-2,0,1,0,0,0,1]",
     "formal_system_id": "SY1",
     "id": "DI73",
     "systematic_scale_id": "SC1216"
@@ -798,13 +816,13 @@
     "systematic_scale_id": "SC1225"
   },
   {
-    "exponents": "[2,1,-2,0,-1,0,-1]",
+    "exponents": "[2,1,-2,0,-1,-1,0]",
     "formal_system_id": "SY1",
     "id": "DI76",
     "systematic_scale_id": "SC1228"
   },
   {
-    "exponents": "[-3,0,-1,0,0,0,1]",
+    "exponents": "[-3,0,-1,0,0,1,0]",
     "formal_system_id": "SY1",
     "id": "DI77",
     "systematic_scale_id": "SC1232"
@@ -816,7 +834,7 @@
     "systematic_scale_id": "SC1235"
   },
   {
-    "exponents": "[-3,0,0,0,0,0,1]",
+    "exponents": "[-3,0,0,0,0,1,0]",
     "formal_system_id": "SY1",
     "id": "DI79",
     "systematic_scale_id": "SC1236"
