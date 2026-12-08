@@ -19,7 +19,8 @@ The tools are intentionally standalone. They do not depend on the application da
 or the M-Layer ORM.
 
 Consumers (e.g. measurand-flask-app) pin a release tag and verify the files listed in `source/json/manifest.json`
-by sha256, so the layout `source/json/` and `source/sqldump/m_layer.dmp` is part of the release contract.
+and `source/sqldump/manifest.json` by sha256, so the layout `source/json/`, `source/sqldump/m_layer.dmp` and the
+manifests are part of the release contract. `uv run pytest` runs the same checks before a release.
 
 ---
 
@@ -70,9 +71,13 @@ git commit -m "Update M-Layer JSON source data"
 ### 4. Update SQL source data
 
 Copy the upstream PostgreSQL plain-text dump (e.g. `m_layer_v5.114.dmp`) over `source/sqldump/m_layer.dmp`. The
-filename stays stable so Git history and consumer pins keep working.
+filename stays stable so Git history and consumer pins keep working. Then regenerate the provenance manifest
+(upstream version, pg_dump version, sha256, row count per table); never edit it by hand:
 
 ```bash
+cp ~/Downloads/m_layer_v5.114.dmp source/sqldump/m_layer.dmp
+uv run python write_sqldump_manifest.py --source-filename m_layer_v5.114.dmp
+uv run pytest -q
 git add source/sqldump
 git commit -m "Update M-Layer SQL source data to v<version>"
 ```
@@ -113,6 +118,16 @@ git tag -a vX.Y.Z -m "<summary>"
 git push origin vX.Y.Z
 ```
 
+Pushing a `v*` tag runs `.github/workflows/release.yml`: it re-runs the tests (manifests must match their files),
+runs the auditor, and creates the GitHub release with notes built from both manifests plus the audit output.
+Attached assets: `m-layer-data-<tag>.tar.gz` (+ `.sha256`) containing `source/` and the audit reports, the audit
+summary and JSON report, and both manifests. A tag with a suffix (e.g. `v2.0.0-rc1`) is published as a
+pre-release, which is a safe way to try the workflow.
+
+measurand-flask-app pins the tag's source tarball; re-pin there with
+`python scripts/fetch_resources.py update m-layer vX.Y.Z` (list `source/sqldump/manifest.json` under `manifests`
+in its `resources.lock.json` so the dump manifest is verified too).
+
 ---
 
 ## Repository layout
@@ -121,16 +136,21 @@ git push origin vX.Y.Z
 .
 ├── extract_mlayer_json.py        # CLI: API → source/json
 ├── summarize_mlayer_sources.py   # CLI: audit SQL dump vs JSON
+├── write_sqldump_manifest.py     # CLI: source/sqldump/manifest.json
 ├── tools/
 │   ├── mlayer_api_extractor.py
-│   └── mlayer_source_auditor.py
+│   ├── mlayer_source_auditor.py
+│   └── sqldump_manifest.py
+├── tests/                        # manifest consistency, parser, comparisons
 ├── source/
 │   ├── json/                     # one file per API collection + manifest.json
 │   └── sqldump/
-│       └── m_layer.dmp
+│       ├── m_layer.dmp
+│       └── manifest.json
 ├── pyproject.toml / uv.lock
 └── .github/workflows/
-    └── mlayer-source-audit.yml
+    ├── mlayer-source-audit.yml   # PRs / main: lint, tests, audit reports
+    └── release.yml               # v* tags: verify, audit, publish release
 ```
 
 ### `source/json`
@@ -138,22 +158,28 @@ git push origin vX.Y.Z
 Collections retrieved from the API at api.mlayer.org, plus `manifest.json` (endpoint, row count and sha256 per
 collection):
 
-- `systems.json`
-- `dimensions.json`
-- `functions.json`
-- `aspects.json`
-- `units.json`
-- `scales.json`
-- `scaletypes.json`
-- `conversions.json`
-- `casts.json`
-- `references.json`
-- `aspectscales.json`
-- `prefixes.json` (no longer extracted)
+| file | endpoint | SQL table |
+|---|---|---|
+| `systems.json` | `/systems` | `system` |
+| `dimensions.json` | `/dimensions` | `dimension` |
+| `functions.json` | `/functions` | `function` |
+| `aspects.json` | `/aspects` | `aspect` |
+| `quantities.json` | `/quantities` | `quantity` |
+| `aspectquantities.json` | `/aspectquantities` | `aspect_quantity` (aspect ↔ quantity, many-to-many) |
+| `units.json` | `/units` | `unit` |
+| `scales.json` | `/scales` | `scale` |
+| `scaletypes.json` | `/scaletypes` | – |
+| `aspectscales.json` | `/aspectscales` | `aspect_scale` |
+| `conversions.json`, `casts.json` | `/conversions`, `/casts` | `conversion_cast` (`is_cast`) |
+| `references.json` | `/references` | `reference` |
+
+Prefixes were removed upstream in M-Layer v5.114 (no `prefix` table, no `scale.prefix_id`) and are no longer
+extracted (since release v2.0.0).
 
 ### `source/sqldump`
 
-Contains a PostgreSQL plain-text `pg_dump`. The auditor reads `COPY ... FROM stdin;` blocks and extracts table rows
+Contains a PostgreSQL plain-text `pg_dump` (`m_layer.dmp`) and `manifest.json`, which records the upstream M-Layer
+version and file name, pg_dump version, sha256 and row count per table. The auditor reads `COPY ... FROM stdin;` blocks and extracts table rows
 from the dump. It ignores DDL and does not require a running database.
 
 ---
@@ -211,7 +237,8 @@ The auditor compares the SQL dump with the JSON source data and produces:
 - an SQL dump summary;
 - a JSON source summary;
 - a high-level count comparison;
-- an entity key comparison;
+- an entity key comparison (including quantities);
+- association key comparisons (aspect–scale, aspect–quantity);
 - a conversion/cast semantic comparison;
 - an optional machine-readable JSON report (`--json-report PATH`).
 
@@ -255,5 +282,6 @@ optional samples). The filter removes rows where `aspect_id = AS1` or a scale id
 
 ```bash
 uv sync --frozen --all-groups
+uv run pytest -q                                   # manifest consistency, parser, comparisons
 uv run ruff check --select E9,F63,F7,F82,F811 .    # the error-only lint CI runs
 ```

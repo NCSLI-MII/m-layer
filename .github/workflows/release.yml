@@ -1,0 +1,149 @@
+name: Release
+
+# Publishes a GitHub release for a pushed version tag (vX.Y.Z, or vX.Y.Z-rcN as a pre-release).
+#
+# Consumers such as measurand-flask-app pin the tag's *source tarball* and verify the manifests in
+# source/json and source/sqldump; this workflow refuses to release if those manifests do not match their
+# files. The data bundle and audit summary attached to the release are a convenience copy of the same files.
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Verify, audit and publish
+    runs-on: ubuntu-latest
+
+    env:
+      SQL_DUMP_PATH: source/sqldump/m_layer.dmp
+      JSON_DIR: source/json
+      REPORT_DIR: reports
+      TEXT_REPORT_PATH: reports/mlayer_source_audit.txt
+      JSON_REPORT_PATH: reports/mlayer_source_audit.json
+      SUMMARY_REPORT_PATH: reports/mlayer_source_audit_summary.md
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Install dependencies
+        run: uv sync --frozen --all-groups
+
+      - name: Verify manifests and tools
+        run: uv run pytest -q
+
+      - name: Run auditor
+        id: audit
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p "$REPORT_DIR"
+          uv run python summarize_mlayer_sources.py \
+            --dump "$SQL_DUMP_PATH" \
+            --json-dir "$JSON_DIR" \
+            --json-report "$JSON_REPORT_PATH" \
+            --filter-sql-conversion-cast \
+            --show-null-counts \
+            --show-distinct-counts \
+            2>&1 | tee "$TEXT_REPORT_PATH"
+          echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Build release notes
+        shell: bash
+        env:
+          AUDIT_EXIT_CODE: ${{ steps.audit.outputs.exit_code }}
+        run: |
+          set -euo pipefail
+          python3 - <<'EOF'
+          import json, os
+          from pathlib import Path
+
+          tag = os.environ["GITHUB_REF_NAME"]
+          dump = json.loads(Path("source/sqldump/manifest.json").read_text())
+          api = json.loads(Path("source/json/manifest.json").read_text())
+          dump_item = dump["collections"]["m_layer"]
+          exit_code = os.environ.get("AUDIT_EXIT_CODE", "unknown")
+
+          lines = [
+              f"# M-Layer source data {tag}",
+              "",
+              "## Sources",
+              "",
+              f"- SQL dump: upstream M-Layer **v{dump['source'].get('upstream_version')}** "
+              f"(`{dump['source'].get('source_filename')}`), sha256 `{dump_item['sha256']}`",
+              f"- API JSON: `{api['source']['base_url']}`, extracted {api['generated_at_utc']}, "
+              f"{api['summary']['collection_count']} collections, {api['summary']['total_rows']} rows",
+              "",
+              "## Collections",
+              "",
+              "| collection | rows |",
+              "|---|---|",
+          ]
+          lines += [f"| {n} | {c['row_count']} |" for n, c in sorted(api["collections"].items())]
+          lines += ["", "| SQL table | rows |", "|---|---|"]
+          lines += [f"| {n} | {c} |" for n, c in dump_item["tables"].items()]
+          lines += [
+              "",
+              "## Audit",
+              "",
+              f"Auditor exit code: `{exit_code}` "
+              + ("(no warnings)" if exit_code == "0" else "(warnings or differences: see the attached report)"),
+              "",
+              "<details><summary>Auditor output</summary>",
+              "",
+              "```text",
+              # GitHub limits the release body to 125000 characters; the full report is attached.
+              Path(os.environ["TEXT_REPORT_PATH"]).read_text()[:100000],
+              "```",
+              "</details>",
+          ]
+          Path(os.environ["SUMMARY_REPORT_PATH"]).write_text("\n".join(lines) + "\n")
+          EOF
+
+      - name: Build data bundle
+        id: bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          name="m-layer-data-${GITHUB_REF_NAME}"
+          mkdir -p dist
+          tar --sort=name --owner=0 --group=0 --numeric-owner \
+              --mtime="$(git log -1 --format=%cI)" \
+              --transform "s,^,${name}/," \
+              -czf "dist/${name}.tar.gz" source reports
+          (cd dist && sha256sum "${name}.tar.gz" > "${name}.tar.gz.sha256")
+          cp source/json/manifest.json dist/json-manifest.json
+          cp source/sqldump/manifest.json dist/sqldump-manifest.json
+          cat "dist/${name}.tar.gz.sha256"
+          echo "name=${name}" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ steps.bundle.outputs.name }}
+        run: |
+          set -euo pipefail
+          prerelease=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then
+            prerelease=(--prerelease)
+          fi
+          gh release create "$GITHUB_REF_NAME" \
+            --title "$GITHUB_REF_NAME" \
+            --notes-file "$SUMMARY_REPORT_PATH" \
+            "${prerelease[@]}" \
+            "dist/${NAME}.tar.gz" \
+            "dist/${NAME}.tar.gz.sha256" \
+            "$SUMMARY_REPORT_PATH" \
+            "$JSON_REPORT_PATH" \
+            dist/json-manifest.json \
+            dist/sqldump-manifest.json
